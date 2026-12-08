@@ -1,0 +1,18 @@
+Delivery operations data
+SKU product-weight data
+PANDORAS
+Cyber-Physical Framework
+Digital Twin
+Analytics
+Sustainability Indicators
+Four-Layer Architecture
+Load-Sensitive Assessment
+Within-Route Spatial Reordering
+Original Route
+Reordered Route
+Shorter Inter-Stop Distance
+Load-Sensitive Transport-Intensity
+Comparative Sustainability Proxies
+Empirical Assessment with Industrial Logistics Data
+Transparent and Reproducible Implementation
+Supporting Urban Freight Optimisation

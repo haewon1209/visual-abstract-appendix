@@ -1,0 +1,15 @@
+Astrocytes
+TRPV1
+GPR55
+CB1
+mCB1
+PPARγ
+Cumyl-PINACA (SGT-24)
+Neuron
+TRPV1
+GPR55
+CB1
+mCB1
+PPARγ
+Necrosis
+Apoptosis

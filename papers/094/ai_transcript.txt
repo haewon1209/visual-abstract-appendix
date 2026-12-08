@@ -1,0 +1,22 @@
+Beer Production
+Spent Hops (Brewing Industry Residue)
+Biochar
+Chemical Activation ($\text{ZnCl}_2$)
+Activated Carbon
+Phenol (Aqueous Solution)
+Phenol Adsorption
+Treated Water
+Characterization
+SEM
+FTIR
+$\text{N}_2$ Adsorption-Desorption
+Adsorption Study
+Kinetics
+Equilibrium
+Pseudo-Second-Order Model
+Cost Assessment
+Production Cost
+Performance-Adjusted Cost
+Circular Economy
+Wastewater Treatment
+Valorization of Brewing-Industry Residues

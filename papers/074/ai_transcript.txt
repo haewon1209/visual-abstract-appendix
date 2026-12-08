@@ -1,0 +1,24 @@
+Open-Weight LLMs
+(7–14B)
+5000 Kazakh instruction-response pairs
+Low-Rank Adaptation (fine-tuning)
+Before fine-tuning
+After fine-tuning
+Evaluation on Benchmarks
+KazMMLU
+ARC
+GPQA
+MMLU-Pro
+GSM8K (Kazakh)
+GSM8K (Russian)
+Key Finding: Language Asymmetry
+Greater improvement
+Kazakh GSM8K
+Russian GSM8K
+Why the Gap? (Manual Audit)
+Kazakh outputs more often truncated before a final answer
+Correct Kazakh reasoning more often scored wrong by answer extraction
+Other Results
+No meaningful average change on the four multiple-choice benchmarks
+GSM8K is the suite's only free-form task, so generality is untested
+Low-resource fine-tuning should be evaluated per checkpoint, benchmark, and language rather than by default.

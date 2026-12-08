@@ -1,0 +1,67 @@
+1. PROBLEM
+Slow-flowing waters
+in Pinglu Canal
+Low flow velocity
+Weak water exchange
+N & P accumulation
+Eutrophication risk
+Canal construction may create
+slow-flowing zones prone to
+nutrient accumulation and
+water-quality deterioration.
+2. HYBRID CONSTRUCTED WETLAND
+Proposed functions and mechanisms—not directly verified
+① Grassed swale
+Sedimentation
+Interception of
+suspended solids
+Uniform
+distribution
+② Surface-flow CW
+Plant uptake
+Phosphorus
+adsorption
+Oxygen release
+③ Subsurface-flow CW
+Microbial
+degradation
+Denitrification
+Organic matter
+removal
+④ Filter
+Filtration
+Adsorption
+Polishing & final
+purification
+3. OPERATING SETTINGS
+(1) Simulated water levels & vegetation
+High water level
+(No vegetation)
+Normal water level
+(No vegetation)
+Normal water level
+(with vegetation)
+Higher observed
+removal in later stages
+(2) Hydraulic Retention Time (HRT)
+12 h 24 h 48 h 72 h
+Suitable HRT
+48 h
+4. PERFORMANCE
+Recommended setting:
+Normal water level
+(with vegetation) + HRT = 48 h
+Pollutant removal efficiency
+COD 33%↓
+NH₃-N 91%↓
+TN 68%↓
+TP 58%↓
+Complementary treatment functions
+among four units
+Subsurface-flow CW:
+Largest COD-removal contribution
+under normal-water-level conditions
+Surface-flow CW:
+Largest TP-removal contribution
+under normal-water-level conditions
+Pilot-scale hybrid constructed wetland shows potential for treating slow-flowing waters in the Pinglu Canal

@@ -1,0 +1,20 @@
+Osteoarthritis (OA)
+Female donor (47 years)
+Male donor (47 years)
+MFCs
+17$\beta$-Estradiol (E2)
+Vehicle control
+RNA sequencing (transcriptomics)
+Gene Set Enrichment Analysis (GSEA)
+Enrichr
+iLINCS
+Female donor's MFCs + E2
+DNA replication and cell-cycle pathways
+MMP1, MMP2, IL12A, MYD88
+Male donor's MFCs + E2
+Chromatin remodeling and developmental signaling pathways (NOTCH1)
+Antigen presentation pathways and mitochondrial genes
+Shared change in both donors
+TIMP1
+Hypothesis-generating findings
+Identifies candidate pathways for validation in larger, sex-balanced cohorts

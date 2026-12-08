@@ -1,0 +1,40 @@
+1. Textile wastewater (problem)
+Different dyes, different molecular structures
+Textile wastewater containing dyes
+Congo Red (CR) - azo dye
+NaO₂S⁻–N=N–SO₃Na
+Rhodamine B (Rh B) - xanthene dye
+H₃C⁺-C₆H₄-C(NH₂)₂-COOH⁻
+Methylene Blue (MB) - phenothiazin dye
+H₃C-C₆H₄-S-CH₂-N-CH₃
+Naphthol Green B (NGB) - Fe-complex nitroso dye
+HO–Fe–SO₃Na
+2. Electrochemical treatment (experimental comparison)
+Identical operating conditions for all tests
+(Image of electrochemical cell setup)
+10 mg L⁻¹ dye
+0.25 M NaCl
+13.0 mA cm⁻²
+Six electrode materials compared
+BDD MMO Graphite Al Fe Ti
+3. Main findings (results)
+Dye removal performance
+CR 88–95% removal by all electrodes
+Rh B 97–99.5% removal only with BDD, MMO, Graphite
+MB 97–99.5% removal only with BDD, MMO, Graphite
+NGB most resistant, 31–42% removal
+L Maximum removal reached after 60 min
+Removal mechanisms depend on electrode material
+BDD, MMO, Graphite Electrochemical → pollutant destruction
+→ pollutant destruction (small molecules, CO₂, H₂O, etc.)
+Al, Fe, Ti Electrocoagulation → pollutant transfer to sludge
+Pollutant transfer to sludge (flocs)
+4. Take-home message (conclusion)
+Graphite is a promising low-cost, more sustainable alternative for large-scale water treatment.
+Abundant and low cost
+Good performance for major textile dyes
+More sustainable option
+Suitable for large-scale application
+Electrode material and dye molecular structure govern treatment efficiency.
+(Diagram showing electrode material affecting pollutant removal)
+→ Treatment efficiency

@@ -1,0 +1,24 @@
+Depressive Episodes
+(Unipolar / Bipolar)
+Healthy Controls
+55 Participants
+Wrist Actigraphy
+Minute-Level Activity (Longitudinal)
+Hierarchical Temporal Modeling
+Within-Day
+(Minute-Level)
+Between-Day
+(Longitudinal)
+Self-Supervised Representation Learning
+Interpretable Circadian Information
+Leakage-Resistant Learning
+Uncertainty-Aware Prediction
+Depressive-Episode Condition
+(vs. Healthy Control)
+Performance Evaluation
+Balanced Accuracy, Sensitivity,
+Specificity, F1-Score, MCC,
+AUROC, AUPRC, Calibration
+Explainable AI
+(Circadian Information)
+A proof-of-concept framework for classifying depressive-episode conditions from wrist actigraphy, integrating hierarchical temporal modeling, self-supervised learning, interpretability, and predictive uncertainty.

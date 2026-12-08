@@ -1,0 +1,9 @@
+Capacity
+Li: 944.2 mAhg$^{-1}$
+Na: 809.3 mAhg$^{-1}$
+K: 606.9 mAhg$^{-1}$
+Li: 0.041 eV
+Na: 0.008 eV
+K: 0.025 eV
+Low diffusion energy barrier
+FeB$_{3}$

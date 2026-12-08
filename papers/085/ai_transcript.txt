@@ -1,0 +1,26 @@
+CT
+MRI
+OCT
+Echocardiography
+2D VLMs
+Slice- or Projection-Based
+Sequential / Video-Like
+3D Foundation Models
+Native 3D VLMs / MLLMs
+Clinical reasoning
+Radiology report generation
+VQA
+Approach Trade-offs
+• Computational efficiency $\checkmark$
+• May discard spatial context $\times$
+• Increasingly model relationships across the full imaging study $\checkmark$
+Key Challenges
+• Computational cost
+• Training-data scale
+• Evaluation methodology
+• Clinical reliability
+Future Progress
+Efficient volumetric representation
+Clinically grounded evaluation
+Standardized benchmarks
+Robust cross-institution validation

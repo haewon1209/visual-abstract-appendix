@@ -1,0 +1,26 @@
+Rainfall
+SWAT Model
+Contaminated riverbed sediment
+Sigmoid (SWAT_ZS)
+Gompertz (SWAT_ZG)
+Rainfall intensity
+Resuspension rate
+Rainfall intensity
+Endogenous pollution release (CBOD)
+Performance improvement
+NSE
+0.81
+0.74
+PBIAS (%)
+11.49
+15.81
+SWAT 2012
+ZS
+ZG
+SWAT 2012
+ZS
+ZG
+Resuspension
+CBOD increase
+Pollutant release pathway
+Endogenous pollution

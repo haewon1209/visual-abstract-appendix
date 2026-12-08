@@ -1,0 +1,23 @@
+Botanical sources
+Basella alba f. rubra
+(Malabar spinach)
+Gomphrena globosa
+(globe amaranth)
+Chromatographic separation
+6-O glycosylated betacyanins
+Gomphrenins
+Acylated gomphrenins
+Cellular bioassays
+Caco-2 Intestinal Epithelial Cells
+cytokines
+IL-8 > 50% inhibition
+Gomphrenins & acylated gomphrenins
+Human PMN Neutrophils
+gomphrenins
+TNF-$\alpha$
+IL-8
+IL-1$\beta$
+ROS
+acylated gomphrenins
+BE3 > BE2
+(Stronger suppression)

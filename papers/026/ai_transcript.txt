@@ -1,0 +1,31 @@
+Peppermint
+(Mentha x piperita)
+Spearmint
+(Mentha spicata)
+Chocolate mint
+(Mentha x piperita f. citrata 'Chocolate')
+Basil
+(Ocimum basilicum)
+UPLC-HRMS/MS
+Mint extracts
+Luteolin-7-O-rutinoside
+(major quantified flavonoid)
+Basil extract
+Kaempferol-3-O-rutinoside and Kaempferol-3-O-glucoside
+(predominant)
+Methanolic plant extracts
+(0.3% v/v)
+Phytochemical profiling
+(flavonoids)
+B. thuringiensis biofilm
+Treated wastewater
++
+LB broth
+Silicon wafer
+SEM
+Surface morphology
+Bacterial-cell dimensions
+Thickness (untreated and methanol-control)
+EDX
+Elemental composition
+(variation among treatments and wastewater conditions)

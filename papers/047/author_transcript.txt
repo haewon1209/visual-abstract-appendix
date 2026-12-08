@@ -1,0 +1,27 @@
+Metformin (oral administration)
+Enters CNS
+(limited but measurable)
+Peripheral actions
+(known)
+$\downarrow$ Hepatic glucose production
+Intestinal AMPK-GLP-1 signaling
+Multiple metabolic effects
+Metformin inhibits neuronal Rap1
+Metformin
+Rap1 $\downarrow$
+AMPK (possible link)
+Neuronal excitability (modulated)
+Improved metabolic outcomes
+Lower blood glucose
+Improved insulin sensitivity
+Better peripheral glucose disposal
+Potential cardiometabolic benefits
+Hypothalamus (VMH)
+Neural and neuroendocrine outputs
+(autonomic pathways)
+Liver ($\downarrow$ glucose production)
+Skeletal muscle ($\uparrow$ glucose uptake)
+Adipose tissue ($\uparrow$ insulin sensitivity)
+Pancreas (modulated hormone secretion)
+Gut (neural and hormonal signaling)
+An emerging central mechanism, complementary to established peripheral actions, with potential implications for precision medicine in diabetes and cardiovascular diseases

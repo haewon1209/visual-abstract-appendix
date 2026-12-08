@@ -1,0 +1,20 @@
+SiO2
+Mouse silicosis model
+(dynamic dust inhalation)
+Lung tissues
+(H&E staining)
+miRNA sequencing
+Transcriptome sequencing
+Integrated omics
+Bioinformatics analysis
+Molecular interaction
+validation
+Silicosis
+(silica-induced pulmonary fibrosis)
+miR-146b-5p
+Btg2
+Prrx2
+Myh10
+Cell cycle
+Fibroblast proliferation
+Fibroblast

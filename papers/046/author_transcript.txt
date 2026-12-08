@@ -1,0 +1,23 @@
+Step 1 – Method Comparison
+24 h Composite Sample
+Influent wastewater
+Filtration
+Centrifugation
+Combined method
+Intracellular fraction
+(cell-associated ARGs, iDNA)
+Extracellular fraction
+(cell-free ARGs, exDNA)
+Analyzed targets by dPCR
+E. coli
+ARG: blaOXA-48 Group,
+blaVIM-1 Group,
+sul1, qnrS1, tetW, vanA, inti1
+Step 2 – Storage Stability Test
+24 h Composite Sample
+Influent wastewater
+Combined method
+• Filtration + Centrifugation
+Storage conditions
+Temperatures: 5 °C and -20 °C
+0 h 1 day ... 63 days

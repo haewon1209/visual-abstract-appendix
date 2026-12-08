@@ -1,0 +1,57 @@
+1. STUDY COHORT
+Benign
+(n = 63)
+Borderline
+(n = 20)
+Ovarian cancer
+(n = 52)
+Other intra-abdominal malignancies
+(n = 19)
+2. PLASMA & EV ISOLATION
+Platelet-free plasma
+CD41+ platelet-derived extracellular vesicles (EVs)
+3. FLOW CYTOMETRY ANALYSIS
+CD41+CD62P+ (activated EVs)
+9 platelet protein markers
+ACTN4, CRKL, ERP29, GELS,
+MAP1A, MYCT1, PHB,
+RELN, SRC
+CD41+CD62P- (resting EVs)
+4. KEY FINDINGS
+MAIN FINDING
+CD62P+ anti-GELS
+Independently associated with ovarian cancer after adjustment for age and CA125
+OVARIAN CANCER-ASSOCIATED EV MARKERS
+CD62P+ anti-GELS
+CD62P+/CD62P- anti-SRC
+CD62P+ anti-ACTN4
+CD62P- anti-ERP29
+CD62P- anti-MAP1A
+STAGE III-IV OVARIAN CANCER (compared to abdominal malignancies)
+CD62P+ anti-ERP29
+OR 2.43 (95% CI 1.53–4.38)
+C-statistic = 0.85
+5. BORUTA FEATURE SELECTION
+Ultrasound
+CA125
+GELS
+(CD62P+ anti-GELS)
+SRC
+(CD62P+/CD62P- anti-SRC)
+ERP29
+(CD62P- anti-ERP29)
+MAP1A
+(CD62P- anti-MAP1A)
+ACTN4
+(CD62P+ anti-ACTN4)
+Candidate markers of ovarian cancer versus benign and borderline adnexal lesions
+CD62P (P-selectin)
+Platelet EV (CD41+)
+EV: extracellular vesicle; CD41: platelet glycoprotein IIb; CD62P: P-selectin.
+6. CLINICAL APPLICATION
+Ultrasound assessment
++
+CA125
++
+Platelet EV protein markers
+Improved discrimination between benign, borderline and ovarian cancer lesions

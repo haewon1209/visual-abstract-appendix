@@ -1,0 +1,46 @@
+Bridging the Allergy–Radiology Gap in Radiocontrast Media Hypersensitivity
+A patient-level linkage study on diagnostic stewardship and re-exposure outcomes
+The Gap Before the Evaluation
+29 patients
+75.9% female
+57.4 y mean age
+62.1% culprit agent not named in the records
+60 months to allergy evaluation
+Index reaction
+75.9% iodinated (ICM)
+24.1% gadolinium (GBCA)
+82.8% immediate (24 of 29)
+45.8% Brown Grade III of immediate
+What the Evaluation Provided
+Skin testing 20 / 29
+4 culprit tested
+16 alternative
+5.0% positive (1 of 20)
+95% candidate agent (19 of 20)
+Baseline tryptase
+EXPLORATORY
+Grade III 8.14
+Grade I-II 3.79
+median µg/L · n = 9 · higher after Grade III reactions (p = 0.016; Holm-adjusted p = 0.079)
+14 / 29 given contrast again
+7 ICM premedicated: 6
+7 GBCA premedicated: 3
+Not planned re-exposure or provocation testing
+3 Reactions, 3 Molecules
+0 / 8 tested class given no reaction
+3 / 6 untested class given p = 0.055 · Holm p = 0.114
+iohexol $\rightarrow$ iohexol cardiac arrest (Grade III)
+iohexol $\rightarrow$ iodixanol Grade II x2 · same Group A
+Severity marked the risk
+3 / 5 Grade III 0 / 8 Grade I-II
+The result must reach the scanner
+allergy report $\times \cdots \times$ scanner
+3 / 3 outside centres
+4 / 7 no contrast
+TAKE-HOME MESSAGE
+A label names an allergy.
+The work-up names a candidate molecule, not tolerance.
+Record the culprit agent, refer early.
+Skin test the class that will actually be given.
+Share candidate agents, test limitations and precautions with the radiologist.
+Individualise decisions with clinical judgement.

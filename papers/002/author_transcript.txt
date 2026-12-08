@@ -1,0 +1,43 @@
+Nutritional and Related Interventions for Metabolic Markers in Polycystic Ovary Syndrome:
+A Systematic Review and Exploratory Meta-Analysis
+STUDY DESIGN
+40 reports of 38 trials
+26 trials in the primary analyses
+Women with PCOS
+Nutraceutical vs placebo or metformin
+Short-term outcomes (6–24 weeks)
+Random-effects (REML, modified Hartung–Knapp)
+RoB 2 and GRADE for each outcome
+MAIN POOLED FINDINGS
+Vitamin D3 vs placebo
+Serum 25(OH)D
+MD +15.2 ng/mL (8.4 to 22.0)
+5 RCTs, N = 298
+GRADE: very low
+Fasting insulin
+MD –1.17 µIU/mL (–3.07 to 0.72)
+3 RCTs, N = 128
+GRADE: very low
+Glucose, HOMA-IR and lipids: CIs include no difference
+Cinnamon vs placebo
+HOMA-IR
+MD –1.03 (–1.97 to –0.09)
+3 RCTs, N = 185
+GRADE: low
+Insulin, glucose, lipids, BMI
+CIs include no difference
+CERTAINTY OF EVIDENCE
+GRADE, 176 outcome estimates
+67
+109
+Low: 67
+Very low: 109
+Moderate or high: 0
+Main limitations
+• few, small trials (≤ 5 per comparison)
+• imprecision and heterogeneity
+• internal data inconsistencies in several reports
+• publication bias not assessable
+All other pooled comparisons (curcumin, omega-3, D-chiro-inositol, myo-inositol ± folic acid, pomegranate juice, cinnamon vs metformin): 95% CIs include no difference.
+Apart from the expected rise in 25(OH)D with vitamin D3, short-term nutraceutical use showed no robust improvement in metabolic markers. The evidence is of low or very low certainty.
+N: participants, RCT: randomized controlled trial

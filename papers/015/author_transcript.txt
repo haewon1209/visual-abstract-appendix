@@ -1,0 +1,21 @@
+30 male players
+8 weeks
+Randomized 1:1
+SINGLE TASK
+PETTLEP imagery
++ usual practice
+n = 15
+2-point
+p < 0.001
+3-point
+p = 0.002
+Usual practice
+No additional imagery
+n = 15
+COGNITIVE DUAL TASK
+2-point
+p < 0.001
+3-point
+p = 0.231
+Significant group × time interaction
+Not significant

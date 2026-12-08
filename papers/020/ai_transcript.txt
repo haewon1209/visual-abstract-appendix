@@ -1,0 +1,18 @@
+Alexandrium pseudogonyaulax
+Southern Baltic Sea
+(Heiligendammi)
+Weekly sampling
+June to September
+2021
+1-L seawater sample
+Filtration (0.22 µm)
+ddPCR
+(eDNA, 28S rRNA)
+Microscopic enumeration
+(25-mL subsample)
+Pronounced temporal co-variation
+(molecular & microscopic)
+DNA detected even when microscopy was below its detection limit
+ddPCR as a sensitive complement to microscopy;
+a standardised 1-L sample can support species-specific
+detection also at low abundance

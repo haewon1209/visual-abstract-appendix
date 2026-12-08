@@ -1,0 +1,24 @@
+HFrEF
+Muscle hypothesis
+Peripheral myopathy
+Ergoreflex overactivity
+Sympathetic excitation
+Exertional symptoms
+Skeletal Muscle Electrical Stimulation (NMES / FES)
+Muscle strength
+Walking distance
+Quality of life
+Established mechanisms
+(in HFrEF muscle)
+Extrapolated mechanisms
+(from healthy volunteers, COPD, critical illness and ageing muscle)
+Unresolved questions and gaps
+Does a programme of stimulation attenuate ergoreflex sensitivity?
+A single biopsy-controlled randomised dataset in advanced heart failure
+A single in vivo spectroscopic study in which muscle energetics did not change
+Absence of contemporary molecular phenotyping of anabolic and proteolytic signalling
+Drift towards decompensated, frail and older populations with mixed ejection fraction
+Translational priorities
+Report stimulation dose as a biological variable
+Use muscle afferent physiology as the primary mechanistic endpoint
+Integrate with exercise-based cardiac rehabilitation (ESC guidelines)

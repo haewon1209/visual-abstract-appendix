@@ -1,0 +1,31 @@
+Factorial inoculation reshaped tea seedling physiology, soil properties, and rhizosphere microbiomes
+1 Experimental design
+2 x 2 x 2 factorial design
+(8 treatments)
+N Z B H
+Z B Z H B H
+ZB ZH HB ZHB
+N: control
+Z: Burkholderia contaminans ZCC
+B: Bacillus-based formulation
+H: Trichoderma-based formulation
+Plant and soil responses
+Z × B Strongest joint response
+Leaf traits Root traits Soil enzymes Soil properties
+Plant physiology: all 7 factorial terms significant; Z × B strongest (R² = 0.315).
+Soil matrix: only Z × B significant (R² = 0.101).
+Bacteria
+Alpha diversity: B and Z × B effects.
+Beta diversity: final Aitchison signal = Z × B only.
+Fungi
+Alpha diversity: H and Z × B effects.
+Beta diversity: strong overall treatment structure.
+4 Cross-layer integration
+Plant traits
+Concordance
+Bacterial community
+Fungal community
+Plant–microbiome concordance was significant under unrestricted permutations.
+Restricted within-treatment tests were not significant.
+Main interpretation: concordance was driven mainly by treatment-level structure.
+Z × B was the most consistent cross-domain signal across plant, soil, and bacterial community responses.

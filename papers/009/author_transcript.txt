@@ -1,0 +1,8 @@
+Fluorescent detection antibody
+Target IgG
+NS1-functionalized bead
+Off-chip assay preparation
+Chip-OMB
+Laser excitation
+On-chip flushing
+Optical background subtraction

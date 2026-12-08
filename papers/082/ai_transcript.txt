@@ -1,0 +1,19 @@
+Hospital IAQ is influenced by
+Occupancy
+Ventilation
+Operational activities
+Indoor emission sources
+Continuous monitoring (low-cost sensors)
+CO2 PM2.5 PM10 CH2O
+Temperature Relative humidity TVOC
+Targeted chemical characterization
+VOCs and specific aldehydes
+Differentiated and recurrent IAQ signatures
+Dynamics mainly associated with occupancy and ventilation demand
+More persistent and seasonally dependent patterns
+Area-specific pollutant profiles (VOCs and aldehydes)
+Periods with acceptable occupancy related CO2 conditions coinciding with elevated chemical pollutant levels
+Wards Waiting rooms ICUs Laboratories
+Long-term multi-parameter monitoring distinguishes function and pollutant specific IAQ signatures
+Area-specific monitoring strategies
+Adaptive hospital IAQ management (smart ventilation / BMS)

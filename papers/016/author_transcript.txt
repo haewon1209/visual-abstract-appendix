@@ -1,0 +1,59 @@
+1. STUDY POPULATION
+AND LABORATORY DIAGNOSIS
+Nationwide, retrospective analysis
+of the epidemiological surveillance system
+of the Mexican Social Security Institute (IMSS)
+All regions
+of Mexico
+2,153
+probable pertussis cases
+with valid RT-qPCR results
+(2024–2025)
+B. pertussis
+RT-qPCR
+↓
+266
+Bordetella pertussis-
+positive cases
+Overall positivity: 12.4%
+2. KEY EPIDEMIOLOGICAL FINDINGS
+55.3%
+of positive cases
+were infants < 1 year
+of age (147/266)
+Highest positivity
+in infants < 1 year:
+21.3%
+(147/689)
+Cases increased markedly
+during early 2025
+Number of positive cases
+2023 2024 2025
+Dec Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+1 0 0 1 3 7 11 9 5 6 8 15
+| | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2023 | | | | | | | | | | |
+| 2024 | | | | | | | | | | |
+| 2025 | | | | | | | | | | |
+Wide geographic distribution of laboratory-confirmed cases
+No records
+1 – 5
+6 – 10
+11 – 20
+> 20
+3. FACTORS ASSOCIATED WITH
+B. PERTUSSIS INFECTION
+Multivariable logistic regression analysis
+Age < 1 year aOR 2.12
+(95% CI 1.20 – 3.77)
+Winter
+symptom onset
+(December – February) aOR 1.88
+(95% CI 1.11 – 3.18)
+Summer
+symptom onset
+(June – August) aOR 2.64
+(95% CI 1.51 – 4.63)
+Nationwide laboratory-based epidemiological surveillance of pertussis
+in the socially insured population in Mexico, 2024–2025

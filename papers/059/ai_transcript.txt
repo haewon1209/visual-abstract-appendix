@@ -1,0 +1,45 @@
+Microbial Inoculants
+(Three Factors)
+Z Burkholderia
+contaminans
+ZCC
+B Bacillus
+subtilis-based
+formulation
+H Trichoderma
+harzianum-based
+formulation
+Balanced $2 \times 2 \times 2$
+root-drench experiment
+Plant physiology
+(e.g., root activity)
+Rhizosphere
+soil properties
+(e.g., cellulase,
+total N)
+Bacterial community
+(16S rRNA gene)
+Fungal community
+(ITS1)
+Composition-dependent responses
+Plant response
+(e.g., root activity)
+$\uparrow$ B, HB
+$\downarrow$ ZHB
+Soil response
+$\uparrow$ Zh, HB: cellulase
+$\uparrow$ Z: total N
+$\downarrow$ ZB: total N
+Key interactions
+Plant (eight traits):
+all factorial terms significant,
+Z $\times$ B explained the most variation
+Soil (eleven variables):
+only Z $\times$ B significant
+Overall conclusion
+Formulation composition
+and interactions, rather
+than inoculant number
+alone, governed the
+observed responses.
+Supports factorial compatibility screening before field validation in tea.

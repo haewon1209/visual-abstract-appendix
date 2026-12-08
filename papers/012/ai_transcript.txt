@@ -1,0 +1,33 @@
+Hospital wastewater (HWW): a concentrated clinical–environmental interface
+Pathogenic microorganisms
+(e.g., ESKAPEE, WHO priority pathogens)
+Antimicrobial-resistant bacteria
+Antimicrobial resistance genes (ARGs) & mobile genetic elements
+Fungal pathogens
+(e.g., Candida auris, azole-resistant Aspergillus fumigatus)
+Viral pathogens
+Protozoan pathogens
+Effluent treatment: reduces bulk load, but with limitations
+Conventional treatment
+Does not uniformly eliminate micropollutants, viable resistant organisms, ARGs, or mobile elements
+Advanced options
+(perform better, but variably)
+Membrane bioreactors
+Activated carbon
+Ozonation
+Ultraviolet irradiation
+Advanced oxidation
+Sink drain biofilm
+Carbapenemase-producing Enterobacterales
+Pseudomonas aeruginosa
+Conceptual endpoint-based framework
+Chemical domain
+Microbiological domain
+Genetic domain
+Functional / ecological domain
+Hospital effluent management (One Health)
+Drain-level source control
+Molecular surveillance
+Endpoint-specific performance criteria
+Regulation beyond conventional physicochemical compliance
+One Health

@@ -1,0 +1,28 @@
+BACKGROUND
+Metformin hydrochloride (MET) gastrointestinal adverse effects (GAEs) are linked to intestinal accumulation, gut microbiota alterations, transporter saturation, and increased serotonin and lactate levels.
+AIM
+To explore and map the global scientific literature on MET-induced gastrointestinal intolerance and diarrhea, focusing on underlying mechanisms and strategies to prevent or mitigate GAEs.
+METHODS
+Web of Science Scopus MeSH DeCS
+Databases Search strategy
+Web of Science and Scopus DeCS/MeSH descriptors
+Study selection
+Performed by two independent reviewers
+Data analysis
+Bibliometrix (biblioshiny)
+Results Overview
+6,998 articles identified
+153 studies included (116 original articles and 37 reviews)
+117 journals
+4.74% annual growth rate (peak between 2022 and 2025)
+45.01 average citations per document
+GAEs constituted the most investigated area (28.1%).
+Followed by molecular mechanisms (11.8%).
+And associated comorbidities (10.5%).
+TOP 3 PRODUCING COUNTRIES
+China (n = 18)
+United States (n = 37)
+India (n = 17)
+The United States led scientific production (n = 37), followed by China (n = 18) and India (n = 17).
+KEY TAKEAWAY
+Despite advances in understanding the mechanisms involved, interventional studies and therapeutic strategies remain underrepresented in literature. Initiatives that strengthen international collaboration and broaden the participation of low- and middle-income countries are essential for the development of more effective and equitable approaches.

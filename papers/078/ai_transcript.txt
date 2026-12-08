@@ -1,0 +1,18 @@
+CTEPH
+Elevated right atrial pressure
+Right ventricular dysfunction
+Systemic venous congestion
+Hepatic congestion
+Elevated FIB-4 index
+Balloon Pulmonary Angioplasty (BPA)
+After BPA
+Improved pulmonary hemodynamics
+Improved right ventricular function
+Alleviated hepatic congestion
+FIB-4 index
+High (>2.67)
+Indeterminate (1.3–2.67)
+Low (<1.3)
+Patients with CTEPH undergoing BPA (n = 31)
+FIB-4 category decreased in every third patient with elevated FIB-4
+A reduction in NT-proBNP was associated with a concurrent change in FIB-4

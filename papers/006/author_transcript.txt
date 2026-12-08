@@ -1,0 +1,21 @@
+INPUTS
+Herbal constituents
+Solvent conditions
+Constituent EF
+Extraction yield
+Composition ratio
+ADDITIVE EXPECTATION
+Weighted combination of constituent-level EF values
+EF × W₁
+EF × W₂
+EF × W₃
+Additive theoretical HMP EF
+QHMCAR
+Endpoint-specific calibration using QHMCAR
+DPPH ABTS TPC TFC
+Additve-deviation analysis
+Predicted vs. observed
+Residual diagnostics
+INTERNAL ASSESSMENT
+Apparent R²: 0.748–0.830
+Nested LOPO Q²: 0.543–0.809

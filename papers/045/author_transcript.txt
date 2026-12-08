@@ -1,0 +1,29 @@
+Skeletal muscle electrical stimulation in HFrEF established mechanisms, extrapolated mechanisms and the untested link
+1 The stimulus is a dose
+motor axons fixed, synchronous, non-selective
+sensory axons obligatory afferent volley
+frequency pulse width duty cycle
+evoked torque (% MVC) sessions completed
+dose = evoked torque × duty cycle × session time × sessions completed
+2 of 22 clinical studies report evoked torque, so dose-response cannot be reconstructed
+Tier 1 $\cdot$ patients with HFrEF small trials, 1998 to 2017
+$\uparrow$ strength, walking distance, peak VO$_2$ repeated RCTs
+$\uparrow$ endothelial function, $\downarrow$ inflammatory markers 1 RCT, n = 24
+oxidative enzyme and MHC I shift (biopsy) 1 RCT, n = 32
+$\downarrow$ muscle sympathetic nerve activity, acute 2 studies
+$\downarrow$ heart failure hospitalisation 1 RCT, n = 120 $\cdot$ unreplicated
+Measured, no change $\cdot$ in vivo muscle energetics (31P-MRS, n = 14): functional gains not attributable to improved oxidative metabolism
+Tier 2 or 3 $\cdot$ borrowed healthy, ageing, critically ill or rodent muscle
+mTOR / AMPK signalling mitochondrial biogenesis
+satellite cell activation reduced proteolysis
+fibre-type selectivity: not supported
+Untested $\cdot$ in any population
+Reset of ergoreflex sensitivity by a stimulation programme (the central prediction of the muscle hypothesis)
+Skeletal myopathy Ergoreflex sensitisation
+muscle phenotype (Tier 1, 1 RCT)
+Sympathetic drive, dyspnoea
+Electrical stimulation no volitional effort acute $\cdot$ MSNA (partly sensory)
+THE DECISIVE STUDY
+Ergoreflex testing before and after 8 to 12 weeks of stimulation versus sensation-matched sham, with evoked torque recorded
+demonstrated in HFrEF extrapolated predicted, never measured
+31P-MRS, phosphorus-31 magnetic resonance spectroscopy; HFrEF, heart failure with reduced ejection fraction; MHC, myosin heavy chain; MSNA, muscle sympathetic nerve activity; MVC, maximal voluntary contraction; RCT, randomised controlled trial

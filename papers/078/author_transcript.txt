@@ -1,0 +1,53 @@
+Study population
+36 patients started BPA
+31 completed the planned BPA programme and final reassessment
+Median age: 68 years
+Women: 41.9%
+Riociguat therapy: 90.3%
+Median BPA sessions: 3 (2–4)
+Median lesions treated: 17 (10–24)
+Safe staged BPA programme
+No in-hospital or 1-year deaths
+Relative change from baseline (%)
+Low FIB-4 <1.3 n = 7
+Indeterminate 1.3–2.67 n = 16
+High FIB-4 >2.67 n = 8
+Baseline
++87%
+25.0%
+62.5%
+50.0%
+Low FIB-4 <1.3 n = 11
+Indeterminate FIB-4 1.3–2.67 n = 14
+High FIB-4 >2.67 n = 6
+Follow-up
+BPA
+Reduced pulmonary vascular load and right ventricular pressure overload
+Changed in FIB-4 after BPA should be interpreted primarily as markers of improved haemodynamics and reduced venous congestion, rather than as evidence of regression of structural liver fibrosis.
+Take-home messages
+BPA markedly improved pulmonary haemodynamics and right ventricular function.
+FIB-4 decreased after completion of the BPA programme.
+Improvement in FIB-4 may reflect partial reversibility of congestion-related hepatic involvement.
+Clinical, haemodynamic and biomarker response after BPA (%)
+RAP mPAP PVR CI NT-proBNP sPAP
+-16%
++22%
+-25%
+-45%
+Baseline
+Low FIB-4 <1.3 n = 7
+Indeterminate 1.3–2.67 n = 16
+High FIB-4 >2.67 n = 8
+Follow-up
+Low FIB-4 <1.3 n = 11
+Indeterminate FIB-4 1.3–2.67 n = 14
+High FIB-4 >2.67 n = 6
+Among patients with elevated baseline FIB-4 (n = 24)
+Improved: 33.3% (8/24)
+Stable: 58.3% (14/24)
+Worsened: 8.3% (2/24)
+p = 0.0039
+All 7 patients with low baseline FIB-4 remained in the low category.
+Elevated baseline FIB-4: 77.4% (24/31)
+Clinical interpretation
+Balloon pulmonary angioplasty was associated with marked haemodynamic and functional improvement and a significant reduction in FIB-4. Among patients with elevated baseline FIB-4, 33.3% improved by one category, suggesting partial reversibility of congestion-related hepatic involvement.

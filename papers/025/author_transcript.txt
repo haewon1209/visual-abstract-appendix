@@ -1,0 +1,26 @@
+Study Population
+Birth Timing
+Clinical Outcomes
+In-hours births
+08:00–16:00
+n = 160 (44.1%)
+Out-of-hours births
+16:00–08:00
+n = 203 (55.9%)
+Composite early outcome
+20.2% vs 12.5%
+(in-hours vs out-of-hours)
+p = 0.071
+Preterm infants
+(<32 gestational weeks)
+n = 363
+Birth timing was not an independent predictor of:
+Composite early outcome*
+(p = 0.071)
+Mortality
+33.0% vs 21.2%
+(in-hours vs out-of-hours)
+p = 0.018
+*Composite early outcome: death <72 h or IVH grade III–IV
+Birth timing was associated with higher mortality,
+but was not an independent predictor after adjustment.

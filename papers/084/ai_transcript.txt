@@ -1,0 +1,10 @@
+Komagataella phaffii
+Standardized bicistronic system
+P$_{AOX1}$ or P$_{THII1}$ EGFP IRES mKate2
+Reports promoter activity (cap-dependent) Should depend on IRES (cap-independent)
+IRES elements assessed
+RhPV TEV PVY S. cerevisiae GPR1 EMCV HCV (negative controls)
+RHPV, TEV, PVY EGFP IRES mKate2 Low, promoter-independent mKate2 (persists after promoter deletion)
+GPR1, EMCV, HCV EGFP IRES mKate2 mKate2 at background
+IRES-dependent translation IRES Residual mKate2 synthesis is due to cryptic promoter activity, not IRES. No element directs detectable cap-independent translation. A standardized system that distinguishes IRES-dependent translation from cryptic transcription and facilitates the search for functional elements.
+Quantitative evaluation of IRES activity in K. phaffii

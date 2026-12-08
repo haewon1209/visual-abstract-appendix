@@ -1,0 +1,26 @@
+MART-1-targeted immunotherapeutic strategies in melanoma
+A SYSTEMATIC REVIEW
+NON-CELL-BASED STRATEGIES
+1 Peptide vaccines
+Mechanism: antigen delivery to APCs.
+Review profile: favorable safety; limited objective responses.
+COMMON MECHANISTIC ENDPOINT
+Melanoma cell
+T cell
+MART-1 peptide (Melan-A)
+MHC-I
+TCR
+2 DNA vaccines
+Mechanism: MART-1 antigen expression and presentation in vivo.
+Review profile: favorable safety; variable immunogenicity.
+All strategies converge on MART-1 peptide-MHC-I recognition by TCR, resulting in melanoma cell killing.
+CELL-BASED STRATEGIES
+3 Dendritic cell vaccines
+Mechanism: ex vivo MART-1-presenting APC infusion.
+Review profile: stronger immune priming; immune-related AEs possible.
+4 TCR-T therapy
+Mechanism: engineered MART-1-specific TCR expression.
+Review profile: higher antitumor activity; higher on-target/off-tumor toxicity risk.
+5 Autologous cell infusion
+Mechanism: ex vivo expansion of patient-derived tumor-reactive T cells.
+Review profile: clinically active ACT approach; product heterogeneity.

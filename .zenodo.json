@@ -1,0 +1,17 @@
+{
+  "title": "멀티모달 대규모 언어모델의 비주얼 초록 판독 연구: 입력 자료",
+  "upload_type": "dataset",
+  "description": "최해원의 석사학위논문 「멀티모달 대규모 언어모델의 비주얼 초록 이해도에 관한 연구」(영남대학교 대학원)의 입력 자료. MDPI 논문 100편의 저자 제공·AI 생성 비주얼 초록 원본 이미지, 문자 영역 보존 이미지, 문자 전사 텍스트.",
+  "creators": [
+    {
+      "name": "Choi, Haewon",
+      "affiliation": "Yeungnam University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "visual abstract",
+    "graphical abstract",
+    "multimodal large language model"
+  ]
+}

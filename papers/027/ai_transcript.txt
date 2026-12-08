@@ -1,0 +1,22 @@
+Study Factors
+Paddle rotation speed
+Radial tablet position
+Bottom-surface exposure (coating)
+Methods
+MT (visualization)
+SW-MT (height measurement)
+Micro-computed tomography
+Photography
+CFD
+Results
+Dissolution
+Erosion extent
+Increase with paddle rotation speed
+OD
+0.5D
+1D
+Comparatively symmetrical
+Pronounced erosion patterns
+Radial displacement affects erosion distribution
+USP Apparatus II
+Post-dissolution tablet shape complements dissolution profiles by revealing the spatial distribution of material loss and may serve as a complementary approach to assessing local hydrodynamic heterogeneity in USP Apparatus II.

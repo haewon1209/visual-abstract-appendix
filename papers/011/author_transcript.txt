@@ -1,0 +1,45 @@
+LID
+MUCOADHESIVE POLYMERS
+POLOXAMER 407
+CHX
+23 °C
+23 °C
+4 °C
+23 °C
+24 h
+Liquid formulation at room temperature (23 °C)
+Mucoadhesive polymers
+PoloXamer 407
+Lidocaine
+Chlorhexidine
+Mucoadhesive physical gel (37 °C)
+Oral mucosa
+Pain relief
+Lidocaine HCl
+Mucoadhesive properties
+HPMC
+Na hyaluronate
+Carbopol 934
+Xanthan gum
+Thermo-sensitive properties
+P407
+Antimicrobial protection
+Chlorhexidine digluconate
+Mechanical & Functional Properties
+Mucoadhesion
+Hydration & Erosion
+Residence Time
+In vitro Release (Dialysis)
+In vitro Permeation (Franz Cells)
+Antibacterial Activity (S. aureus)
+Stability (pH, T gel, t gel)
+Gelation (T gel, t gel)
+Chlorhexidine incorporation did not compromise the technological and mechanical performance of the gels.
+P407 concentration was the main factor governing gel performance.
+Antibacterial activity was maintained and drug permeation was negligible.
+Formulation P20-HPMC050-LC (20% P407-HPMC 0.50% dual-loaded)
+• Residence time up to 120'
+• LID released > 80% after 120'
+• CHX released>10% after 120'
+• Wide inhibition zone after 24 h
+• Stable up to 2 months

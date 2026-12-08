@@ -1,0 +1,29 @@
+METHODS
+1. Report identification
+Sanitary survey reports were compiled from websites of regulatory agencies, research organisations and technical contractors.
+2. Eligibility screening
+Reports were included if they informed microbiological monitoring and classification and contained sufficient methodological detail.
+3. Data extraction
+A structured framework based on PRISMA-ScR was used to extract information on key survey components.
+4. Thematic analysis
+Extracted data were analysed across five thematic categories to characterise methodological approaches.
+5. Included reports
+110 sanitary surveys from 7 European jurisdictions were included in the review.
+KEY RESULTS
+Catchment & Environmental Characterisation
+Pollution Source Assessment
+Environmental Process Assessment
+Shoreline Survey
+Monitoring Design
+GEOGRAPHIC COVERAGE (7 Jurisdictions)
+CONCLUSIONS
+All surveys described catchment setting, but quantitative indicators (e.g., population, land use, livestock) were inconsistently reported.
+All surveys identified potential sources, but quantification of wastewater discharges, overflows and agricultural sources varied widely.
+Hydrodynamic assessment ranged from descriptive approaches to model-based analyses; statistical rainfall analyses were uncommon.
+Most surveys included field inspections to verify and identify pollution sources; with variable coverage and detail.
+Monitoring locations and production area boundaries were justified and delineated differently across reports.
+Sanitary surveys follow a common conceptual framework but differ considerably in methodological implementation and level of detail.
+Variation was observed in quantification of pollution sources, environmental analyses, and monitoring design approaches.
+Differences likely reflect changes in guidance, data availability, technical resources and institutional practice.
+Harmonised methodologies and clearer reporting could strengthen transparency, comparability and public health protection.
+Substantial heterogeneity in sanitary survey methodology was observed across jurisdictions. Greater harmonisation of reporting standards and environmental analysis could improve transparency, comparability and evidence-based management of shellfish production areas.

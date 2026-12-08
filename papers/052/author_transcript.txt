@@ -1,0 +1,27 @@
+Making scattered X-ray sources visible in 3D
+C-arm imaging in a thoracolumbar spine surgery phantom setup
+1 Capture
+2 Locate in 3D
+3 Compare protection
+Pinhole + scintillator
++ CMOS camera
+Beam-entrance surface
+At the tested surgeon position
+No plate $\cdot$ 140 cm above the floor
+2D scatter-source signal
+Torso phantom
+$\text{mSv/h} \cdot \text{lateral}$
+$\text{mSv/h} \cdot \text{under-table}$
+Depth camera
+Operating table.
+$1.9\times$ measured ratio
+Monte Carlo ratio: 1.90
+3D room geometry
+Lower edge 135 cm
+No measurable reduction
+Signal + spatial context
+Lower edge 120 cm
+20.2% lateral $\cdot$ 6.4% under-table
+Source signal mapped onto 3D surfaces
+At this position, projection choice mattered more than plate height.
+Phantom study $\cdot$ Radiography mode $\cdot$ One exposure per condition $\cdot$ Illustrations are schematic

@@ -1,0 +1,28 @@
+Three-Dimensional
+Target Capture
+(Magnetic Beads)
+Bead Immobilization
+Internal Fluid Flushing
+Modulated Optical
+Background Subtraction
+Sample
+(Serum / Plasma)
+Bead Cluster
+(Signal)
+Surrounding
+Solution
+(Background)
+Background-
+Subtracted Signal
+High-Sensitivity
+Fluorescence
+Immunoassay
+Chip-Based
+Optical Modulation
+Biosensing
+Compact
+Microfluidic
+Immunoassay
+Anti-DENV-2
+NS1 IgG
+Immunoassay

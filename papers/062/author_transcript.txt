@@ -1,0 +1,52 @@
+Domain & Motivation
+Depression disrupts activity
+and circadian rhythms.
+Wrist actigraphy enables
+continuous, objective
+monitoring.
+Problem
+Traditional approaches often use engineered
+features or isolated temporal windows.
+Within-day and between-day behavioural
+variation may not be jointly represented.
+Small participant-level datasets increase
+the risk of leakage and poorly calibrated
+predictions.
+Dataset: Depression
+55 participants
+23 depression-
+condition participants
+32 healthy controls
+Minute-level wrist-actigraphy
+recordings
+Participant treated as the
+independent analytical unit
+Results
+Overall Performance
+Calibration
+Missing-Data
+Robustness
+Key Insights
+Explainability
+Integrated Gradients
+Temporal Occlusion
+SHAP
+Morning activity & relative
+amplitude most influential
+Method: HC-MAT Framework
+Minute-level Actigraphy
+30-min Patches
+Within-Day Transformer
+Between-Day
+Transformer
+Fold-Local SSL
+Masked + Temporal-order +
+Contrastive
+Circadian Features
+M10, L5, RA, IS, IV
+Gated Fusion
+Participant-Level
+Classification
+Calibration & Uncertainty
+Ensemble + Temperature
+Scaling + Conformal

@@ -1,0 +1,54 @@
+1. Input Data
+Temperature (°C)
+Humidity (%)
+Soil moisture (m³ m⁻³)
+Latitude & Longitude (°)
+Cultivation area (ha)
+Arecanut production (t)
+Genotype information (genetic traits)
+2. Data Preprocessing
+Data cleaning
+Missing value handling
+Outlier removal
+Consistency check
+Data stratification
+Stratify by region / genotype / yield class
+Ensure balanced representation
+SMOTE-ENN
+Handle data imbalance
+Combine SMOTE (oversampling) and ENN (undersampling)
+Feature normalization
+Scale features to uniform range
+Final feature set
+Temperature Humidity Soil moisture
+Latitude Longitude Cultivation area
+Arecanut production Genotype
+3. Model Framework
+Random Forest (RF)
+(Spatial feature learning)
+Attention-BiLSTM
+(Temporal feature learning)
+Capture nonlinear relationships
+Learn temporal dependencies
+Feature importance
+Focus on important time steps using attention
+Hybrid prediction fusion
+Combine spatial and temporal predictions
+Improve accuracy and robustness
+Arecanut yield prediction
+Predicted yield (t ha⁻¹)
+4. Results and Insights
+High predictive accuracy
+R² = 0.91
+Low prediction errors
+RMSE = 0.39
+MAE = 0.30
+MAPE = 8.11%
+Robust spatiotemporal yield prediction
+Effectively captures spatial and temporal variations across regions, genotypes and production conditions.
+Supports genotype-aware, data-driven arecanut cultivation
+Provides reliable yield estimates to inform sustainable arecanut cultivation and planning.
+Improved prediction accuracy and robustness
+Effective use of multi-source data with advanced preprocessing
+Reliable spatiotemporal yield estimation
+Towards sustainable arecanut cultivation in Central Karnataka

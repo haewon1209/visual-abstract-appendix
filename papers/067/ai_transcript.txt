@@ -1,0 +1,23 @@
+Friuli Venezia Giulia,
+Italy
+Data Representation
+Historical groundwater head
+(autoregressive)
+Climatic variables
+Seasonal encoding
+Polynomial transformations
+Differenced series
+Climate-enhanced engineering
+Machine Learning Models
+XGBoost
+Random Forest
+LSTM-NN
+Groundwater Head Prediction
+26.5-year monitoring record
+$\downarrow$
+$\downarrow$
+$\downarrow$
+$\rightarrow$
+$\rightarrow$
+Groundwater Head
+Key Takeaway: Model performance depends strongly on data representation (feature engineering) rather than algorithm choice alone.

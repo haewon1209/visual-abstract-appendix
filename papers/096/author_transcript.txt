@@ -1,0 +1,13 @@
+IBA1 CD68 DAPI TUBB3 S100 DAPI
+-SCs
+Intended directed
+repair in a 15 mm
+rat sciatic nerve
+resection injury
++SCs
+Biomimetic scaffold consisting of a
+collagen hollow tube conduit containing
+stacked arrays of highly aligned PCL
+nanofibers in a fibrin hydrogel matrix
+Host response results in the formation of a cell-
+dense core interfering with nerve regeneration

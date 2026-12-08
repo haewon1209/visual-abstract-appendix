@@ -1,0 +1,45 @@
+Ion storage — CP
+Li / Na / K+
+Calculated capacity
+and migration
+• Matched electrode
+tests needed
+Capacitive architectures
+Cone-rich arrays:
+measured deionization
+• Not isolated-cone
+validation
+Sensing — mainly CP
+Adsorption and
+electronic descriptors
+• Selectivity and recovery
+need testing
+Field emission — DE for films
+Measured on conical
+carbon films
+Ideal-cone comparisons
+remain model dependent
+Catalysis — mainly CP
+M1
+B
+C
+D
+• Modeled active sites
+and pathways
+• Matched catalytic
+tests needed
+Carbon nanocones
+Geometry • topology • interfaces
+Architecture-specific evidence
+Molecular adsorption — CP
+Chitosan-associated
+binding models
+• Release and biological
+tests needed
+Optical response — mainly CP
+Calculated molecular/
+electronic response
+• Device performance
+not established
+Application landscape with computational predictions and architecture-specific experiments
+CP: computational prediction; DE: direct experimental evidence for the named architecture

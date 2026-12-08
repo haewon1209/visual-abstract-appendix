@@ -1,0 +1,52 @@
+HOSPITAL MICROENVIRONMENTS
+IAQ is shaped by different functions, occupancy, ventilation and local sources
+Waiting & common areas
+Consultation areas
+CO2
+PM2.5
+CH4O
+tVOC
+T
+RH
+Hospitalization ward
+Pathological anatomy laboratory
+ICU
+INTEGRATED MONITORING APPROACH
+CONTINUOUS SENSING
+Occupancy-driven peaks
+Persistent chemical accumulation
+Mostly low, episodic events
+TARGETED CHEMICAL PROFILING
+VOCs + aldehydes
+Sampling campaigns across representative areas
+AIRBORNE MICROBIOME ANALYSIS
+Bacteria + fungi
+Contextual characterization of microbial communities
+TIME + PLACE + POLLUTANT
+Understanding when, where and which pollutants change
+POLLUTANT-SPECIFIC PATTERNS ACROSS AREAS
+Common areas
+Wards
+ICU
+Consultation areas
+Laboratories
+Acceptable CO2
+Ventilation indicator appears adequate
+Elevated CH4O / VOCs
+Chemical accumulation remains
+FROM DATA TO ACTION
+Integrated monitoring helps reveal the real drivers of IAQ and supports targeted, adaptive management in hospitals.
+DETECT PATTERNS
+Continuous data and targeted analysis identify events and pollutant trends
+IDENTIFY DRIVERS
+Link patterns to occupancy, ventilation, activities, and outdoor influence
+SUPPORT TARGETED ACTION
+Prioritize measures: ventilation, filtration, source control and operational practices
+ADAPTIVE MANAGEMENT
+Integrate indicators into the BMS to adapt and maintain healthy IAQ
+HEALTHIER HOSPITALS
+SAFER ENVIRONMENTS
+BETTER CARE FOR PATIENTS, STAFF AND VISITORS
+DATA
+EVIDENCE
+ACTION

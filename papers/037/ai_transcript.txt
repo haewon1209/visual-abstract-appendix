@@ -1,0 +1,19 @@
+Septic Shock
+Acute Kidney Injury
+Multicenter Randomized Trial (Adults in ICU)
+1:1 Randomization
+oXiris-Based CVVHD
+Conventional CVVHD
+Short-Term Physiologic Observations
+(Lower with oXiris)
+Norepinephrine Dose
+Lactate
+C-Reactive Protein
+SOFA Score
+ICU Stay
+Blood Purification
+Primary Outcome
+28-Day Mortality
+Lower with oXiris, but Not Statistically Significant
+Conclusion
+No significant reduction in 28-day mortality; encouraging, hypothesis-generating physiologic observations support a definitive trial.

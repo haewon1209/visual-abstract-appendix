@@ -1,0 +1,25 @@
+Peripheral nerve defect
+Collagen hollow tube
+Fibrin hydrogel
+Schwann cells (SCs) (optional)
+Aligned PCL nanofibers (stacked arrays)
+Experimental model
+Rat sciatic nerve resection model (15 mm, 12 weeks)
+Comparison groups
+Autograft
+SC-seeded fibrin-nanofiber scaffold
+Fibrin-nanofiber scaffold
+Collagen hollow tube
+Lesion-only control
+Key results
+Regeneration (functional and morphometric analyses)
+Autograft
+SC-seeded
+Hollow tube
+Fibrin-nanofiber scaffold (non-SC)
+Lesion-only control
+Macrophage-rich core in fibrin-nanofiber scaffolds
+Macrophage-rich core
+Persisting PCL nanofibers
+Devoid of SCs and regenerated axons
+The host response impairs tissue integration and the regenerative potential of the scaffold, showing that theoretical biomimetic design does not necessarily translate into practice.

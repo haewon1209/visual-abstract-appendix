@@ -1,0 +1,20 @@
+186 Countries
+(2020–2023)
+Cattle
+Buffalo
+Goats
+Sheep
+Camels
+Data & Allocation
+FAOSTAT (Tier 1)
+Dairy herd (only cattle)
+Allocate to milk
+Whole-herd methane
+(buffalo, goats, sheep, camels)
+(using country-specific shares of animals in milk)
+Decomposition (Shapley)
+Country shares +
+Species mix -
+Within-species intensity -
+Cross-species comparisons are accounting constructs
+until boundaries and influential records are explicit.

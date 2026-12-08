@@ -1,0 +1,33 @@
+Slow-Flowing Water Body
+in the Pinglu Canal
+Low Flow Velocity
+Weak Water Exchange
+Nitrogen and Phosphorus Accumulation
+Eutrophication
+Hybrid Constructed Wetland (HCW)
+Grass Swale
+Surface-Flow Constructed Wetland
+Subsurface-Flow Constructed Wetland
+Filter
+Operating Conditions
+Vegetation (Planted)
+Water Level (Normal)
+Hydraulic Retention Time (HRT)
+48 h
+Multi-Pollutant Removal
+COD
+NH3-N
+TN
+TP
+33%
+91%
+68%
+58%
+Ecological Restoration
+Unit Contributions
+Subsurface-Flow Constructed Wetland
+Mainly COD Removal
+Surface-Flow Constructed Wetland
+Most TP Removal
+Four Units
+Functional Complementarity

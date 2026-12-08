@@ -1,0 +1,44 @@
+Implementation of an Antimicrobial Stewardship Program
+in a University Hospital and Its Impact on Antibiotic Use and Clinical Outcomes:
+a Quasi-Experimental Study
+Background & Aim
+Antimicrobial resistance is a major global health challenge.
+Hospital-based ASPs promote appropriate antibiotic use.
+Aim Introduce and implement an ASP in a university hospital and assess its impact on antibiotic prescribing patterns and patient outcomes.
+Study Design and Intervention
+Phase I Pre-implementation (2023)
+Phase II Implementation (2024)
+Phase III Full implementation (Dec 2024-Feb 2025)
+Single-center study (infectious disease consultations)
+Antimicrobial stewardship program
+Multidisciplinary team
+Proactive consultations
+Dedicated infectious disease team
+Study Population
+1,673
+infectious disease
+consultations
+975
+patients
+Main Results
+Carbapenem prescribing
+40% 32.1% 24.4% 18.6%
+30%
+20%
+10%
+0%
+Phase I (2023) Phase II (2024) Phase III (Dec 2024-Feb 2025)
+Reduction in carbapenem prescribing during ASP implementation
+Antimicrobial stewardship interventions
+60% 48.1% 54.1% 54.0%
+40%
+20%
+0%
+Phase I (2023) Phase II (2024) Phase III (Dec 2024-Feb 2025)
+Increase in stewardship interventions during ASP implementation
+Clinical outcomes
+In-hospital mortality (no statistically significant difference)
+30-day in-hospital mortality (no statistically significant difference)
+Length of stay (LOS) (no statistically significant difference)
+Conclusion
+ASP implementation was associated with reduced carbapenem prescribing and increased antimicrobial stewardship interventions, without statistically significant differences in mortality or length of stay.

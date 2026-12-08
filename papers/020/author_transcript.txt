@@ -1,0 +1,13 @@
+Study organism
+Sampling & analysis
+Comparison
+Alexandrium pseudogonyaulax
+Seawater sampling (1 L)
+eDNA extraction
+ddPCR (28S rRNA GCN)
+Microscopy (cell enumeration)
+GCN per cell
+Field-derived
+(Heiligendamm)
+Culture-derived
+(Kremp et al. 2019)

@@ -1,0 +1,23 @@
+Textile Dyes
+CR NGB Rh B MB
+Electrode Materials
+BDD MMO Graphite Aluminum Iron Titanium
+Textile Dye Wastewater
+Electrochemical Treatment
+Electrochemical Oxidation
+Electrocoagulation
+Decolorization
+Decolorization Performance (after 60 min)
+Higher decolorization for CR, Rh B, and MB:
+BDD, MMO, Graphite
+Most resistant dye:
+NGB
+Specific Electrical Energy Consumption (at 60 min)
+BDD ~12–15 kWh m⁻³
+MMO ~2.22–2.96 kWh m⁻³
+Graphite ~3.46–4.33 kWh m⁻³
+Aluminum ~4–6 kWh m⁻³
+Iron ~4–6 kWh m⁻³
+Titanium ~28–30 kWh m⁻³
+Key Takeaway
+Graphite represents a promising low-cost candidate for further evaluation.

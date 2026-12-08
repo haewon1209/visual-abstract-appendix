@@ -1,0 +1,29 @@
+Personalized Spine Surgery
+Individualized diagnosis
+Surgical planning
+Risk stratification
+Rehabilitation and outcome monitoring
+Outputs (Sustained Attention)
+VRT
+% VRT/RT
+RT
+OE
+CE
+Potentially Related to
+Rehabilitation adherence
+Work capacity
+Medication management
+Postoperative self-care
+Study Framework
+Clinical-outcome assessment
+Patient-reported outcome measures (PROMs)
+Repeated online CVAT testing (baseline & follow-up)
+Prospective, Longitudinal Observational Cohort
+Harmonized common core
+Disease-specific modules (diagnosis, procedure, clinical endpoint, sample size, analysis)
+Candidate Spine Cohorts
+Lumbar disk herniation
+Cervical disk herniation / radiculopathy
+Cervical myelopathy
+Lumbar spinal stenosis
+Postoperative or revision cohorts

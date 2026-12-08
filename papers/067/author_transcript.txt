@@ -1,0 +1,40 @@
+STUDY AREA & DATA
+Friuli Venezia Giulia Region, Italy
+Groundwater monitoring wells
+Rivers
+26.5 years (1998–2024)
+monthly groundwater head monitoring
+Hydro-meteorological data
+Precipitation
+Temperature
+Potential evapotranspiration
+Other climatic variables
+DATA REPRESENTATION (Feature Engineering)
+Autoregressive groundwater head lags
+Climatic variables
+Seasonal encoding
+Polynomial transformations
+Differenced series
+Randomly shuffled inputs
+Climate-enhanced representation
+Captures delayed recharge, groundwater memory and seasonality
+models compared
+XGBoost (Gradient Boosting)
+Random Forest (Ensemble Trees)
+LSTM-NN (Deep Learning)
+TASK
+Monthly groundwater head prediction
+KEY RESULTS
+Using only historical groundwater head
+XGBoost R² = 0.9988
+Random Forest R² = 0.9244
+LSTM-NN R² = 0.9130
+Using hydro-meteorological & engineered features
+LSTM-NN R² = 0.9611
+Random Forest R² = 0.9454
+XGBoost R² = 0.9370
+Climate-enhanced representation achieves the highest accuracy by better representing delayed recharge and seasonal groundwater dynamics.
+KEY TAKE-HOME MESSAGE
+Model performance depends strongly on how data are represented. XGBoost excels with autoregressive inputs, while LSTM-NN performs best when climatic and engineered features capture hydrogeological processes.
+Insightful data representation is as important as algorithm choice for reliable groundwater forecasting.
+This study provides a reproducible framework to guide the use of machine learning for sustainable groundwater management.

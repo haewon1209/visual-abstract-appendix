@@ -1,0 +1,30 @@
+Lipid Nanomedicines
+Liposomes
+Ionisable LNPs
+Cationic lipid systems
+Solid lipid platforms
+Lipid-polymer hybrids
+Systemic administration
+Tumour access (transcytosis, paracellular leakage)
+Cell-type allocation (malignant, stromal, immune)
+Internalisation
+Intracellular sorting
+Endosomal escape (when required)
+Cargo release or bioconversion
+Molecular action (target engagement)
+Upstream gains can fail downstream
+Sequestration
+Recycling
+Lysosomal trapping
+Inefficient escape
+Delayed release
+Uncertain cell allocation
+Toxicity
+Strong mechanistic inference requires
+Distinguish carrier from cargo
+Resolve cellular and subcellular location
+Demonstrate cargo-specific pharmacology
+Delivery requirements are cargo-dependent
+Nucleic-acid LNPs: require cytosolic access and intracellular machinery
+Liposomal small molecules: may depend more on timed release, bioconversion, and active-drug exposure
+Central design implication: identify the dominant biological bottleneck and prioritise safe, cell-specific pharmacological output rather than uptake intensity alone.

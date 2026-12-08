@@ -1,0 +1,27 @@
+Functional trait adaptations of Festuca gracillima ecotypes
+Different strategies for contrasting environments
+Steppe accession
+Slower rhizochron (longer root appearance interval)
+Fewer roots per plant (longer root lifespan)
+Higher fine-root proportion (greater uptake efficiency, smaller diameter)
+Faster phyllochron (faster leaf appearance rate)
+Transition accession
+Faster rhizochron (shorter root appearance interval)
+More roots per plant (higher turnover)
+Slower phyllochron (slower leaf appearance rate)
+MAIN DISCOVERY
+Rhizochron and phyllochron decoupling
+Shoot and root development operate on distinct ontogenetic clocks.
+Phyllochron (shoot)
+Leaf appearance rate
+Faster in steppe ecotype
+Rhizochron (root)
+Root appearance rate
+Slower in steppe ecotype
+Dual strategy
+The steppe ecotype combines resource capture (greater fine root proportion, smaller leaves) with resource-use efficiency (slower rhizochron).
+Independent traits
+Root and shoot traits vary independently rather than along a single acquisitive–conservative axis.
+Adaptive value
+These trait combinations are consistent with adaptation to drier, resource-limited environments.
+Temporal decoupling allows dynamic adjustment to environmental conditions, optimizing resource acquisition and use.

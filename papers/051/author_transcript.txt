@@ -1,0 +1,14 @@
+1 DEVELOPMENT
+Microemulsion composition design and incorporation of Brazilian red propolis extract (RPE)
+Oil phase
+Surfactant / Co-surfactant
+Aqueous phase
+2 COLLOIDAL SYSTEM CHARACTERISTICS
+F4-RPE50 RPE-loaded colloidal system
+3 ANTIOXIDANT ACTIVITY
+DPPH• scavenging activity
+IC₅₀ = 8.93 µg mL⁻¹
+(F4-RPE50)
+4 ANTILEISHMANIAL ACTIVITY
+Activity against Leishmania infantum
+IC₅₀ = 0.56 µg mL⁻¹

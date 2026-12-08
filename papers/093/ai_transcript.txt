@@ -1,0 +1,29 @@
+Silesian ICU Registry
+25,344 admissions
+(2010–2020)
+34 intensive care units
+Interaction analysis
+48 characteristics
+Fixed calendar periods
+Linear continuous time
+Spline continuous time
+Temporal heterogeneity
+The association with
+intra-ICU death
+changes over time
+for nearly half of
+the characteristics.
+Most of the movement tracks
+a changing population.
+Changing association over time
+Strengthens
+Stable
+Weakens
+Model performance
+Retained discrimination
+out of period
+Over-predicted
+risk in the
+final quintile
+Multi-year registry analyses should test
+temporal homogeneity rather than assume it.

@@ -1,0 +1,12 @@
+Tumour access Target-cell allocation Uptake Intracellular fate Cargo-specific action
+Upstream signals
+Early endosome
+Early endosome
+Recycling
+Lysosomal loss
+Productive escape
+Functional cytosolic cargo
+siRNA $\rightarrow$ RISC $\rightarrow$ Gene silencing
+mRNA $\rightarrow$ Protein expression
+Genome-editing cargo $\rightarrow$ Gene editing
+Productive delivery

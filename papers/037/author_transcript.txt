@@ -1,0 +1,54 @@
+204 randomized • 202 analyzed
+Adults with septic shock and AKI requiring CVVHD
+Multicenter pilot randomized clinical trial • King Saud Medical City and a collaborating tertiary ICU, Saudi Arabia
+STUDY POPULATION & DESIGN
+PRIMARY OUTCOME • 28-DAY MORTALITY
+EXPLORATORY OBSERVATIONS
+Adults ($\ge$18 years) with:
+• Sepsis-3 septic shock
+• Acute kidney injury (KDIGO)
+• Independent indication for CRRT
+60%
+39.0%
+47.1%
+oXiris CVVHD
+n = 100
+Filter changed every 24 h
+for up to 72 h
+Conventional CVVHD
+n = 102
+Local compatible membrane
+and replacement practice
+0%
+oXiris
+39/100
+Control
+48/102
+Norepinephrine (72 h)
+p = 0.003
+0.18 vs 0.25 $\mu$g/kg/min
+Lactate (72 h)
+p = 0.009
+2.2 vs 2.8 mmol/L
+C-reactive protein (72 h)
+p < 0.001
+54.6 vs 75.2 mg/L
+SOFA score (72 h)
+p = 0.007
+3.1 vs 3.5
+ICU length of stay
+p = 0.020
+13.7 vs 16.1 days
+Both arms: CVVHD $\cdot$ target dose 20-30 mL/kg/h
+Unfractionated heparin circuit anticoagulant
+Reported circuit/safety observations
+No statistically significant 28-day mortality reduction
+Premature filter clotting: 8/100 vs 7/102
+Pilot feasibility sample; not powered
+to confirm a mortality difference
+Posterior OR 0.745 (95% CI 0.472-1.176)
+oXiris filters supplied in kind; manufacturer had no role
+Posterior probability of benefit: 89.7%
+Directionally favorable, but compatible with no benefit.
+The 28-day mortality effect remains uncertain; short-term observations are hypothesis-generating.
+These findings do not establish clinical efficacy or support routine adoption.

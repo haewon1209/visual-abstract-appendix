@@ -1,0 +1,32 @@
+Disease context
+Podocyte
+Glomerulus
+Diabetic nephropathy effects on podocytes
+1. Hypertrophy and effacement
+2. Apoptosis and detachment
+3. Podocytopenia (cell loss)
+Albuminuria
+Clinical outcome
+RAB3A siRNA
+EV isolation
+Small RNA-seq + RT-qPCR
+non-coding RNAs (ncRNAs)
+Podocytes
+SEC-based qEV columns
+Signaling route
+Cell pellet obtention
+RT-qPCR and Western blot
+Centrifugation, RNA and protein obtention
+EV ncRNA landscape under Rab3A silencing and HG
+HG
+NG+scr vs NG+siRAB3A
+hsa-miR-126-3p
+NG+siRAB3A vs HG+siRAB3A
+miR-126-3p target identification
+miR-126-3p target IRS1 and cell signaling pathway
+Small RNA-seq data
+Differentially expressed ncRNAs
+IRS1
+PI3K
+Akt
+RAB3A silencing alters EV ncRNA cargo, highlighting miR-126-3p as a potential link between vesicular trafficking and IRS1/PI3K-Akt signaling in diabetic nephropathy

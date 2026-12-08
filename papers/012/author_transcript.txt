@@ -1,0 +1,33 @@
+Hospital sources
+Patients & wards
+Clinical support units
+Drains & P-traps biofilms
+Excreta, wound and respiratory flora
+Pharmacy, laboratories, imaging, laundry
+Persistent reservoirs; bidirectional transmission
+Hospital effluent
+Pharmaceuticals, disinfectants, MDR pathogens, ARGs, virulence determinants, MGEs
+Co-occurring hazards persist through the system
+Pharmaceuticals & biocides
+MDR pathogens
+ARGs + MGEs
+Virulence determinants
+Receiving waters & sediments
+On-site treatment (where present)
+Municipal sewer network
+Communal WWTP
+Partial removal
+Mixing and dilution
+Incomplete removal
+Environmental exposure
+Sludge / biosolids
+Chemical
+Microbiological
+Residual drugs, biocides, metabolites
+Viable pathogens and MDR organisms
+Genetic
+Functional / ecological
+ARGs, virulence genes, mobile elements
+Selection, transfer, downstream exposure
+No single removal metric defines effluent safety.
+Hospital wastewater should be evaluated across chemical, microbiological, genetic, and functional/ecological endpoints.

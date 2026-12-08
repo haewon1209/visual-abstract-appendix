@@ -1,0 +1,26 @@
+AlphaFold3
+Structural Modeling
+Molecular Docking
+Replicated Molecular Dynamics (MD)
+QM/MM Refinement
+Bovine Chymosin B (Chn)
+Tyr77 (open)
+k-Casein (κ-CN)
+His-Pro region
+Phe105-Met106 (scissile region)
+Asp34
+Asp216
+Pre-reactive Chn/κ-CN Complex
+Substrate Recognition
+Catalytic Organization
+MD: Dynamic Organization
+Tyr77 predominantly open
+Substrate binding stabilized by His-Pro region
+Scissile region locally mobile
+QM/MM: Hydrogen-Bond Network and Potential-Energy Response
+Asp34
+O(water)...C(carbonyl)
+Asp216
+Potential energy
+Low-energy region (~2.6–2.9 Å)
+2.0 Å

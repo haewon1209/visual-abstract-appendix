@@ -1,0 +1,14 @@
+Comparison
+Crestal approach
+Lateral window approach
+13 RCTs 17 reports
+Pooled outcomes
+OUTCOME k (STUDIES) EFFECT (95% CI) GRADE
+Implant failure 0.1 0.3 1 3 10 $\text{O}\text{O}\text{O}\text{O}$ Very low
+Membrane perforation 0.1 0.3 1 3 10 $\text{O}\text{O}\text{O}\text{O}$ Very low
+Marginal bone loss, 12 months -3 -2 -1 0 1 $\text{O}\text{O}\text{O}\text{O}$ Low
+Vertical bone gain, 12 months -3 -2 -1 0 1 $\text{O}\text{O}\text{O}\text{O}$ Very low
+Vertical bone gain, 6 months -3 -2 -1 0 1 $\text{O}\text{O}\text{O}\text{O}$ Very low
+Postoperative pain, day 0–1 -4 -3 -2 -1 0 1 $\text{O}\text{O}\text{O}\text{O}$ Very low
+Current evidence does not establish superiority of either approach
+Certainty: very low to low Choose by: residual bone height $\cdot$ sinus anatomy $\cdot$ treatment objectives $\cdot$ operator experience Pooled estimate; — 95% CI

@@ -1,0 +1,45 @@
+1 Evidence provenance audit
+Trace key safety claims to
+the original sources
+Check whether measurement
+conditions were retained
+2 Human toxicity
+Inhalation
+Dermal
+Ingestion
+3 Environmental fate and aquatic effects
+Completely miscible
+in water
+Aqueous half-life:
+~1–7 days
+Volatilization from water
+Low bioaccumulation
+Biodegradation
+is conditional
+Evidence provenance audit
+(Icon)
+(Icon)
+(Icon)
+Of nine quantitative claims traced,
+only two retained their original conditions.
+Methanol $\rightarrow$ formate $\rightarrow$
+metabolic acidosis, optic nerve injury
+and CNS toxicity
+Ambient liquid fuel
+Lower SOx and PM
+than heavy fuel oil
+Growing use
+in shipping
+(Icon)
+(Icon)
+(Icon)
+(Icon)
+(Icon)
+(Icon)
+Methanol remains a comparatively milder marine fuel, but its safety profile is conditional, not absolute.
+Use source-specific conditions
+when citing safety parameters.
+Apply toxicity-aware detection
+and response thresholds.
+Update environmental data to support
+evidence-based risk management.

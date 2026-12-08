@@ -1,0 +1,30 @@
+Climate Change Challenges for Livestock
+Heat stress
+Feed and water scarcity
+Climate-sensitive disease
+Precision Livestock Farming (PLF)
+Health
+Welfare
+Production
+Environmental impact
+Mitigation
+CH4
+Precision feeding and additive-dosing for enteric methane reductions
+Adaptation
+Wearable and non-invasive sensors to detect heat-stress-related behavioural changes early
+Smart climate-control systems for lower housing energy use
+Continuous, automated, real-time monitoring of individual animals
+Dairy and beef cattle
+Small ruminants
+Pigs
+Poultry
+Barriers to Adoption
+High investment costs
+Limited interoperability
+Insufficient technical support
+Uneven applicability to extensive and smallholder systems
+PLF
+Genetic strategies
+Nutritional strategies
+Management strategies
+Stronger livestock resilience and environmental sustainability under a changing climate

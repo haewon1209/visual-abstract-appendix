@@ -1,0 +1,22 @@
+Upper Optical Camera
+On-Camera Processing
+Internal Confirmation Logic
+Industrial Communication
+Plant PLC
+Lower Optical Camera
+Edge Tear (Field-Confirmed)
+Automatic Conveyor Stop
+Staged Evaluation
+Technical Assessment
+Industrial and Belt-Loop Tests
+Control-System Integration
+Six Investigation Groups
+Corrective Observation (7 August)
+Protective-Stop (31 October)
+Maintenance (Repaired)
+Key Takeaway
+Camera-Interface Recognition
+Confirmed Output
+Plant Action
+Field Confirmation
+Must Be Reported Separately

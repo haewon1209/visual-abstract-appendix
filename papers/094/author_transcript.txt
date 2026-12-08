@@ -1,0 +1,58 @@
+1. RAW MATERIAL
+Spent hops
+(Humulus lupulus L.)
+Dry-hopping residue
+from brewing industry
+2. THERMOCHEMICAL CONVERSION
+Pyrolysis
+(N₂ atmosphere)
+450–750 °C
+60 – 120 min
+Chemical activation
+ZnCl₂,
+700–800 °C
+60 – 90 min
+3. PRODUCED MATERIALS
+& TEXTURAL PROPERTIES
+BIOCHAR
+S_BET
+113.6 m² g⁻¹
+V_pore
+0.087 cm³ g⁻¹
+ACTIVATED CARBON
+S_BET
+755.9 m² g⁻¹
+V_pore
+0.442 cm³ g⁻¹
+CHARACTERIZATION
+SEM
+FTIR
+N₂ adsorption (BET)
+4. PHENOL ADSORPTION PERFORMANCE
+Rapid adsorption
+Equilibrium ≈ 60 min
+Best fit: pseudo-second-order
+R² = 0.999
+Adsorption capacity
+increases with temperature
+Langmuir qmax
+727.46 mg g⁻¹
+at 55 °C
+5. COST-PERFORMANCE ASSESSMENT
+PRODUCTION COST
+(US$ kg⁻¹ of adsorbent)
+Biochar
+13.40
+Activated carbon
+24.35
+COST-PERFORMANCE
+(US$ g⁻¹ of phenol adsorbed)
+Biochar
+0.856
+Activated carbon
+0.516
+Activated carbon has
+higher production cost
+but lower cost-performance
+due to superior adsorption
+capacity.

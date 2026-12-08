@@ -1,0 +1,24 @@
+Gene Expression Omnibus Analysis Workflow
+Generation and storage of transcriptomic data in public databases
+Meniscal fibrochondrocytes
+17β-estradiol treatment
+RNA sequencing
+(NextSeq 550)
+Public repository
+GEO: GSE199087
+Full transcriptome and perturbagen analysis
+GSEA
+Pathway enrichment analysis
+Enrichr
+Gene list exploration
+iLINCS
+Drug perturbation mapping
+Construction of a secondary database based on multi-analysis
+Differential expression
+Pathway signatures
+GSEA
+Overlapping pathways
+Enrichr
+iLINCS
+Cross-platform overlap
+Pathway analysis reveals sex-specific, estrogen-driven gene expression changes in human knee meniscal fibrochondrocytes

@@ -1,0 +1,36 @@
+ACTINIDIACEAE
+Kiwifruit
+ANACARDIACEAE
+Mango
+BROMELIACEAE
+Pineapple
+CARICACEAE
+Papaya
+CUCURBITACEAE
+Cantaloupe, Casaba melon, Honeydew melon, Watermelon
+SAPINDACEAE
+Lychee, Longan, Rambutan
+ERICACEAE
+Blueberries, Cranberries
+CACTACEAE
+Dragon fruit, Cactus fruit (Prickly pear)
+MORACEAE
+Fig
+MYRICACEAE
+Chinese bayberry (Yangmei)
+MUSACEAE
+Banana
+EBENACEAE
+Persimmon
+LAURACEAE
+Avocado
+VITACEAE
+Grapes, Raisins
+RUTACEAE
+Clementine, Grapefruit, Lemon, Lime, Orange
+ROSAEAE
+Apple, Apricot, Peach, Pear, Cherry, Strawberry, Raspberry, Blackberry
+LYTHRACEAE
+Pomegranate
+ARECACEAE
+Date, Coconut

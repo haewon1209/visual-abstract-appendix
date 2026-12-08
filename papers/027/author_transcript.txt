@@ -1,0 +1,29 @@
+Tablet types
+Device
+Fixation types
+Measurements pre-dissolution
+Results
+Model tablet (MT)
+USP Apparatus II
+Adhesive
+Magnet
+Fixation positions
+Mass (m)
+Height
+Bottom-coated MT
+Dissolution profile
+Height
+0D
+0.5D
+1D
+Stirring speed (rpm)
+Photograph
+Micro-CT
+Steel washer - MT (SW-MT)
+Experimental settings
+Calculated parameters
+Bottom-coated SW-MT
+H2O
+Q40
+EH
+asymmetry

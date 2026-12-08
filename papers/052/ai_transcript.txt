@@ -1,0 +1,16 @@
+Pinhole collimator + Cesium iodide scintillator (high sensitivity) + CMOS camera + Depth camera
+C-arm fluoroscopy
+Three-dimensional visualization of scattered radiation sources
+Beam-entrance surface
+Operating table
+Surgeon (measurement position)
+Experimental conditions
+Projection
+Lateral (LR)
+Under-table (AP)
+Without plate
+With plate (lower edge 135 cm)
+With plate (lower edge 120 cm)
+3D visualization identifies scattered radiation sources
+Projection matters more than plate position
+The movable lead-glass plate reduces scattered radiation at a height of 120 cm

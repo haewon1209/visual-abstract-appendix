@@ -1,0 +1,32 @@
+UPSTREAM
+BASELINE & REFERENCE CONDITIONS
+MIDSTREAM
+INDUSTRIAL IMPACT & TOXIC STRESS
+DOWNSTREAM
+EUTROPHICATION & PLASTICS ACCUMULATION
+UPSTREAM
+DO: 6.13 mg L⁻¹
+Shannon Diversity H'
+>2.25
+Nutrient levels: low visual
+Metal schematic: visualize dissolved metals
+• peak Cd 0.804 mg L⁻¹
+• degree contamination >20
+Biological Response: lower biological productivity 1.55
+REDUCED BIOLOGICAL ACTIVITY
+Macrophyte t(10.33 mg L⁻¹)
+Trophic Indices:
+ALGAL BLOOMS & MICROPLASTICS HOTSPOT
+Plastics accumulation
+Oxygen: visualized decline to 5.19 5.19 mg L⁻¹
+Single-Parameter WQI
+Integrated Clustering / PQI
+MARGINAL
+UPSTREAM Baseline
+MIDSTREAM Toxic Stress
+DOWNSTREAM Hypertrophic / Plastics
+INDIRECTS
+HEI
+TRIX
+Shannon H'
+COMPARISON OF ASSESSMENT METHODOLOGIES

@@ -1,0 +1,39 @@
+RSD incubation
+CK
+(flooded control)
+WS
+(low C/N: 55.5)
+KB
+(high C/N: 110.8)
+C/N ratio controls carbon partitioning
+WS (low C/N)
+KB (high C/N)
+Rapid decomposition
+Slow decomposition
+$\uparrow$ BG, CBH, XYL
+$\uparrow$ SOC, $C_{org}$
+$\uparrow \text{CH}_4$ emissions
+$\uparrow$ Carbon sequestration efficiency (high)
+$\uparrow$ SOC, $C_{\min}$
+$\downarrow \text{CH}_4$ emissions
+Carbon sequestration efficiency (moderate)
+$\downarrow$ NGWP
+Climate trade-off outcomes
+Balancing soil carbon gain and climate cost
+SOC gain
+(carbon sequestration)
+Climate cost
+(GHG emissions)
+Trade-off: rapid carbon gain (WS) vs. lower climate impact (KB)
+WS (low C/N)
+KB (high C/N)
+Higher carbon sequestration
+Lower $\text{CH}_4$ emissions
+$\times$ Higher $\text{CH}_4$ emissions
+Lower GWP and NGWP
+$\checkmark$ Improved climate benefit
+30 days
+45 °C
+Anaerobic conditions
+RSD: reductive soil disinfestation; WS: wheat straw; KB: kiwifruit branches; SOC: soil organic carbon; CBH: cellobiohydroxyde; $\text{CH}_4$: methane; GHG: greenhouse gas; GWP: global warming potential; NGWP: net global warming potential; MBC: microbial biomass carbon; $\beta$G: $\beta$-1,4-glucosidase; XYL: $\beta$-1,4-xylosidase
+Organic amendment C/N ratio governs the balance between soil carbon sequestration and greenhouse gas emissions during RSD, revealing a critical carbon–climate trade-off

@@ -1,0 +1,20 @@
+High Glucose
+Podocyte (Diabetic Condition)
+RAB3A silencing (siRNA)
+Podocyte
+RAB3A
+Extracellular Vesicles (EVs)
+Non-coding RNAs (ncRNAs)
+miR-126-3p
+EV ncRNA analysis
+High-throughput sequencing
+RT-qPCR (validation)
+IRS1/PI3K-Akt signaling
+IRS1
+PI3K
+Akt
+Altered EV-associated ncRNAs (including miR-126-3p)
+Protective responses
+Pathogenic responses
+Diabetic Nephropathy (DN)
+RAB3A shapes EV ncRNA cargo in diabetic podocytes, and EV-associated ncRNAs, such as miR-126-3p, may contribute to the pathophysiology of DN.

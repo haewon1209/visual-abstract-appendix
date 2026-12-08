@@ -1,0 +1,54 @@
+From pretreatment to enhanced anaerobic digestion:
+Breaking sludge structural barriers for more methane
+Pretreatment technologies
+THP
+Thermal hydrolysis
+160–180 °C
+Ultrasound
+Cavitation & shear
+100–600W/L
+Alkaline
+Chemical hydrolysis
+pH 10–13
+AOP
+Advanced oxidation
+O₃/H₂O₂/UV
+Biological
+Enzymatic/microbial
+Enzymes
+Outcomes for
+anaerobic digestion
+Methane yield
+(CH₄)
+Organic removal
+(VS/TS)
+Digestion rate
+Sludge reduction
+Energy recovery
+Pretreated sludge
+Hydrolysis
+Acidogenesis
+Acetogenesis
+Methanogenesis
+Raw sludge structure (floc)
+Urban wastewater
+Raw municipal sludge
+EPS matrix
+Microbial cell
+Organic matter
+Inorganic particles
+Cell disruption
+Rupture of cell wall and membrane
+Release of intracellular organics
+EPS solubilization
+Depolymerization of EPS
+(proteins, polysaccharides, humic substances)
+Particle-size reduction
+Disintegration of flocs and aggregates
+Increase in specific surface area
+SCOD release
+SCOD ↑
+Solubilization of organic matter
+Increase in SCOD
+Enhanced biodegradability
+Increased accessibility and enzyme susceptibility

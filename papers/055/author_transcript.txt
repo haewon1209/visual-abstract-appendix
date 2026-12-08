@@ -1,0 +1,48 @@
+n = 163
+FRAILTY STATUS
+(n = 163)
+Robust
+27.6%
+(n = 45)
+Pre-frail
+46.0%
+(n = 75)
+Frail
+26.4%
+(n = 43)
+Non-robust
+72.4%
+(n = 118)
+Age ≥ 60 years
+Receiving SGLT-2 inhibitors (≥ 1 month)
+CKD-predominant population
+Prospective, cross-sectional study (April 1 – June 1, 2026)
+Frailty assessed using a modified Fried-based frailty phenotype
+SGLT-2 inhibitor use defined the study population.
+FRAILTY COMPONENT PROFILE
+(n = 163)
+Low handgrip strength
+52.8%
+Low physical activity
+41.1%
+Self-reported exhaustion
+24.5%
+Slow walking speed
+23.3%
+Unintentional weight loss
+13.5%
+PRE-FRAIL PARTICIPANTS
+(n = 75)
+Low handgrip strength was the most frequent component.
+61.3%
+Slow walking speed was present in only
+8.0%
+SELECTED ASSOCIATIONS (with non-robust status)
+Higher BMI
+↑ Higher odds of non-robust status aOR 1.12 (95% CI 1.03–1.22)
+Higher Charlson Comorbidity Index (CCI)
+↑ Higher odds of non-robust status aOR 1.42 (95% CI 1.12–1.81)
+Higher hemoglobin level
+↓ Lower odds of non-robust status aOR 0.72 (95% CI 0.57–0.91)
+Frailty and pre-frailty were common in this CKD-predominant cohort receiving SGLT-2 inhibitors.
+Weakness was prominent even among pre-frail participants, highlighting the physical vulnerability of this contemporary clinical population.

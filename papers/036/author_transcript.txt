@@ -1,0 +1,32 @@
+Quantification of 67 biomarkers in patients with metabolically unhealthy obesity (MUO)
+UK Biobank; N=62,341
+Integrated Metabolomics + Hematology (96 biomolecules)
+67 LASSO-derived MUO biomarkers
+PC1 (Explained Variance: 19.1%)
+PC2 (Explained Variance: 7.40%)
+Four biomarker-defined patient clusters
+Identification of novel MUO subtypes and associations with cardiovascular-kidney-metabolic-related outcomes
+Subtype I
+(Amino acid-enriched and renal stress)
+↑ BCAA, creatinine, urate
+Subtype II
+(metabolically preserved)
+↑ HDL particles, ApoA, SHBG
+↓ testosterone
+Subtype III
+(Lipid-depleted)
+↓↓ $\omega$-6, linoleic acid, VLDL, LDL-C
+↑ bilirubin
+Subtype IV
+(Lipid-enriched)
+11 VLDL, LDL-C, $\omega$-6, remnant cholesterol
+outcomes
+Coronary Heart Disease
+Atrial Fibrillation
+Heart Failure
+Stroke
+Ischemic Stroke
+Hemorrhagic Stroke
+Peripheral Artery Disease
+Chronic Kidney Disease
+Death

@@ -1,0 +1,6 @@
+Development Disease Mechanisms Drug Discovery Regenerative Medicine Precision Therapeutics
+Primary Cells Cell Immortalization iPSC Reprogramming Organoids
+In Vitro Cellular Models
+Key Strategies Influencing Factors Characterization & Validation
+Primary Cell Derivation Cell Immortalization iPSC Reprogramming Organoid Generation Cell Source Selection Signaling Pathways Microenvironmental Regulation Tissue Self-Organization
+Emerging Technologies Organ-on-a-Chips 3D Bioprinting Future Directions

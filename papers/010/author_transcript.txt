@@ -1,0 +1,26 @@
+Biocontainment transport of patients with high-consequence infectious diseases
+Narrative review and integrated operational framework for emergency medical systems
+Narrative review
+PubMed/MEDLINE
+Scopus
+WHO, ECDC, CDC and national guidance
+Four-link containment chain
+Personal protective equipment
+Physical containment envelope
+Negative pressure and HEPA filtration
+Structured decontamination
+Integrated operational framework
+Seven-phase mission workflow
+Low
+Medium
+High
+Three-tier complexity classification
+Technician
+Physician/Nurse
+Team leader
+Coordinator
+Role-based responsibilities
+Patient safety
+Healthcare worker protection
+Public health protection
+Evidence-informed $\cdot$ Expert-derived $\cdot$ Proposed framework (not yet formally validated)

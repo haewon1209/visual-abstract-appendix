@@ -1,0 +1,14 @@
+Kazakh fine-tuning improved Russian more than the Kazakh it targeted
+ADAPT EVALUATE RESULT
+LoRA
+5,000 human-curated Kazakh instruction-response pairs
+KazMMLU ARC
+GPQA MMLU-Pro
+GSM8K
+adapters trained only on Kazakh
+Kazakh Kazakh +2.6 pp
+Russian +6.9 pp
+11 open-weight LLMs, 7–14B GSM8K accuracy change, 10 checkpoints, paired signed-rank $p = 0.0059$
+AUDIT 400 generated responses hand-coded Kazakh splits; GSM8K also evaluated in Russian
+60% truncated before a final answer 70% correct reasoning Part of the gap is response form, not reasoning
+15% 20%

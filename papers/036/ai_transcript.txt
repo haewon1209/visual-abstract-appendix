@@ -1,0 +1,31 @@
+UK Biobank obese participants
+(n = 62,341)
+Integrated metabolomics and hematology
+Metabolomics
+(96 metabolites)
+Hematology
+(serological parameters)
+67 biomarkers
+K-means clustering
+Subtype I
+Subtype II
+Subtype III
+Subtype IV
+MUO
+Four metabolic subtypes
+CKM-related outcomes
+Coronary heart disease
+Higher risk: Subtype II, Subtype IV
+Atrial fibrillation
+Lower risk: Subtype IV
+Heart failure
+Higher risk: Subtype III
+Chronic kidney disease
+Higher risk: Subtype I
+(n = 43,577)
+Non-MUO
+(n = 18,764)
+Integrated metabolomic and hematologic profiling
+Identifies metabolic subtypes within MUO
+with different patterns of association
+with CKM-related outcomes

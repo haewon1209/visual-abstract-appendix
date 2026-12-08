@@ -1,0 +1,54 @@
+Future climate projections
+Three SSPs
+SSP1-2.6
+SSP3-7.0
+SSP5-8.5
+Three future periods
+2041–2060
+2061–2080
+2081–2100
+CHELSA-ISMIP3b
+CMIP6 ensemble
+Hydroclimatic indicators
+(precipitation-based)
+Mean precipitation
+Consecutive Dry Days
+(CDD)
+Number of dry spells
+(CDDn)
+R95pTOT
+(Very Wet Days)
+Iberian Peninsula
+Precipitation declines
+across southern and
+interior basins
+CDD increases
+(in parts of southern Iberia)
+CDDn increases mainly
+across eastern and
+northeastern Iberia
+Higher precipitation
+concentration
+(in Mediterranean and
+southeastern regions)
+Hydroclimatic stress framework
+Based on historical CDD
+and the fraction of
+R95pTOT quintiles
+River basin assessment
+Grid-cell and watershed scales
+Combined hydroclimatic stress
+(by 2081–2100 under SSP5-8.5)
+Douro
+Tagus
+Guadiana
+Guadalquivir
+Ebro
+Hydroclimatic stress
+Very High
+High
+Moderate
+Implications
+Water resources
+Agriculture
+Ecosystems

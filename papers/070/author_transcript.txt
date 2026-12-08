@@ -1,0 +1,62 @@
+1. CLIMATE PROJECTIONS
+(High-resolution)
+CMIP6
+ensemble
+(9 GCMs)
+ISIMIP3b
+bias
+adjustment
+CHELSA
+downscaling
+(~1 km)
+Daily
+precipitation
+(1950–2100)
+2. HYDROCLIMATIC INDICES
+(Daily precipitation-based)
+PR
+Mean annual
+precipitation
+CDD
+Consecutive
+Dry Days
+CDDn
+Number of
+Dry Spells
+Fraction of
+R95pTOT
+Fraction of annual
+precipitation from
+very wet days
+3. HYDROCLIMATIC STRESS
+FRAMEWORK
+VERY HIGH
+CDD
+(top quintile)
++
+VERY HIGH
+Fraction of
+R95pTOT
+(top quintile)
+HYDROCLIMATIC
+STRESS
+Areas jointly exposed to
+prolonged dry conditions and
+increasing precipitation concentration
+Water
+availability
+Adaptation
+strategies
+Climate-informed
+water
+management
+4. RIVER-BASIN SCALE
+ASSESSMENT AND IMPLICATIONS
+Higher future vulnerability
+under SSP3–7.0 and SSP5–8.5
+Tagus
+Guadiana
+Guadalquivir
+Future climate change will increase dry conditions and
+precipitation concentration, leading to greater hydroclimatic
+stress in southern Iberian river basins.

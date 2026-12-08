@@ -1,0 +1,28 @@
+Rosaceae
+(Amygdaloidae and Rosoideae)
+15 Plant Species
+Methanolic Extracts
+(Aerial Parts)
+Phenolic Profiling
+HO-C6H3-CH2-CH2-OH
+LC-MS/MS
+Chlorogenic Acid
+(in Amygdaloideae)
+Antioxidant Capacity
+ABTS
+DPPH
+Antioxidant Potency
+HO-C6H4-C6H3-OH
+Ellagic Acid
+(in Rosaceae)
+Antiviral Activity
+DNA Viruses
+RNA Viruses
+Influenza A and B
+Antiviral Activity
+Prunus webbii
+Highest Total Phenolic Content
+Sorbus umbellata
+Highest Total Flavonoid Content
+Potentilla speciosa
+Highest Ellagic Acid Content

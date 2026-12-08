@@ -1,0 +1,31 @@
+BIM MODEL DEVELOPMENT
+A 3D hospital model was developed using Autodesk Revit.
+AUTODESK REVIT
+BIM-AR INTEGRATION
+The BIM model was integrated into an AR application.
+Revit BIM Model
+Unity 3D Platform
+vuforia™ AR Engine
+AR Application (Android)
+FIELD APPLICATION AND MONITORING
+The AR application was used on-site to compare planned (BIM) models with actual construction.
+PLANNED (BIM MODEL)
+VS.
+ACTUAL CONSTRUCTION
+DEVIATION DETECTION
+Planned and actual conditions are compared to identify deviations early.
+SCHEDULE CONTROL
+Early identification of schedule deviations
+COST PERFORMANCE
+Reduction of rework and potential cost overruns
+DECISION SUPPORT
+Improved communication and informed decision-making
+PROJECT OUTCOMES
+The system supports better project performance.
+IMPACT ON SUSTAINABLE CONSTRUCTION
+Improved resource efficiency
+Reduced rework and material waste
+Better time management
+Enhanced stakeholder collaboration
+Supports sustainable project delivery
+BIM-integrated AR provides a practical and effective solution for real-time construction progress monitoring, leading to improved schedule control, cost performance, and sustainable project outcomes.

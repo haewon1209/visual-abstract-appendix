@@ -1,0 +1,23 @@
+SYNTHESIS
+Shear-spinning
+Triton X-100
+UV 365 nm
+C$_{9}$H$_{19}$
+ZnO-PPO
+composite fiber
+(photocatalyst)
+(polymer matrix)
+Complete degradation
+in 1 h
+100%
+TOC removal
+in 6 h
+68%
+Reusability (5 cycles)
+Degradation (%)
+1
+2
+3
+4
+5
+PPO/ZnO

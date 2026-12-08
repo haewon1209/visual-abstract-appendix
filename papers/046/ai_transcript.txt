@@ -1,0 +1,29 @@
+Sample Preparation (Compared)
+Filtration-based
+Centrifugation-based
+Combined (filtration + centrifugation)
+Digital PCR
+sul1
+blaOXA48 group
+blaVIM1 group
+vanA
+tetW
+QnrS1
+intI1
+Municipal Wastewater
+iDNA (intracellular DNA)
+exDNA (extracellular DNA)
+Method Evaluation
+Repeatability
+Operational time
+Usability
+Consumable costs
+Qualitative workflow characteristics
+Descriptive recovery
+Key Results
+Most target signals in iDNA (>98%)
+Filtration and combined methods: higher usability
+Combined method: ~15% higher consumable costs
+Storage Effects
+Up to six days: no decrease in mean recovery below lower limit
+24 h: decrease in iDNA recovery

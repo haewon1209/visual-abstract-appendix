@@ -1,0 +1,23 @@
+Cumyl-PINACA
+(SGT-24)
+Neurons
+Astrocytes
+Metabolic activity
+Mitochondrial function
+Morphology
+Cell death
+Neurons
+↓ Metabolic activity
+↓ Mitochondrial membrane potential
+↓ ATP levels
+Early apoptosis
+Cell death
+Astrocytes
+Receptor involvement
+CB1
+TRPV1
+PPARγ
+CB1
+PPARγ
+Attenuated neurotoxicity in neurons
+Attenuated neurotoxicity in astrocytes

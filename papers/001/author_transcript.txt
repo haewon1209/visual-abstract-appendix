@@ -1,0 +1,40 @@
+Bladder collection and dissection
+Urothelium
+Detrusor muscle
+Sample processing
+Immunofluorescence (IF)
+RT-qPCR
+Western blot (WB)
+Molecular expression
+Cnr1
+Cnr2
+Relative expression
+Not detected
+CB1R (~50 kDa)
+CB2R (~40 kDa)
+Summary of main findings
+CB2R
+High expression in umbrella cells
+(Cn/2 = in urothelium)
+Urothelium
+CB2R
+Neurons (often close to SP-positive fibers)
+Submucosa
+Detrusor muscle
+CB2R AND CB1R
+Present in detrusor muscle
+CB1R
+Occasional staining in umbrella cells and detrusor
+(Cn/1 not detected)
+CB1R
+Endothelial cells
+Key results
+Cn/2 mRNA detected in urothelium and
+detrusor (higher expression in urothelium)
+Cn/1 mRNA not detected
+CB1R and CB2R proteins detected by Western blot
+CB2R localized in umbrella cells and detrusor muscle
+CB1R primarily in detrusor cells
+CB2R in neurons in close contact with Substance P-positive fibers
+Conclusion
+CB1R and CB2R are differentially expressed and localized in the feline urinary bladder, suggesting a potential role of the endocannabinoid system in urothelial signaling, neural modulation and bladder function.

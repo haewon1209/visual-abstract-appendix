@@ -1,0 +1,80 @@
+Exercise-Induced Bronchoconstriction in Children with Controlled Asthma
+Without Prominent Exercise-Related Symptoms: Prevalence and Associated Factors
+METHODS / PATIENTS AND METHODS
+Study design
+Cross-sectional study
+Participants
+67 children
+with controlled asthma
+Exercise challenge test
+with serial spirometry
+Assessments
+Demographic & environmental
+characteristics
+Allergic history (rhinitis,
+atopic eczema, food allergy,
+drug allergy)
+Laboratory: total IgE,
+eosinophil %, sensitization
+Baseline pulmonary
+function (spirometry)
+Definition of EIB
+A decrease in FEV1 ≥10% from
+baseline at any time after exercise
+FEV1 % of baseline
+Baseline 5 10 15 30
+70 80 90 100
+-≥10%
+decrease
+Time after exercise (min)
+Children with
+controlled asthma
+without prominent
+exercise-related
+symptoms
+Measurements
+at
+5, 10, 15, and
+30 min
+post-exercise
+FINDINGS / OUTCOMES
+1. Prevalence of EIB
+EIB was objectively detected in
+24 of 67 children
+(35.8%)
+Atopic eczema
+Allergic
+rhinitis
+Food
+allergy
+Total IgE
+Eosinophil %
+Aeroallergic
+sensitization
+Despite
+controlled
+asthma, no
+prominent
+exercise-related
+symptoms, and
+preserved baseline
+lung function
+37.5% vs. 14.0%
+p = 0.035
+Not significantly associated with EIB
+2. Associated factors (univariate analysis)
+3. Multivariable logistic regression
+EIB was objectively detected in more
+than one-third of children with
+controlled asthma without prominent
+exercise-related symptoms despite
+preserved baseline pulmonary function.
+Adjusted OR 3.95
+95% CI 1.08 - 14.41
+p = 0.038
+A history of atopic eczema may help
+identify children with persistent
+susceptibility to exercise-induced
+airway narrowing who might
+otherwise remain unrecognized.
+EIB: exercise-induced bronchoconstriction; FEV1: forced expiratory volume in 1 second; IgE: immunoglobulin E; OR: odds ratio; CI: confidence interval.

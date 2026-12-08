@@ -1,0 +1,15 @@
+Rainfall
+Runoff
+Sediment Resuspension
+Pollutant Release (CBOD)
+Riverbed Sediments (Endogenous Pollution)
+SWAT (SWAT_2012)
+Model Modification
+Introduce a rainfall-driven nonlinear resuspension term
+Nonlinear Response
+Pollutant Release
+Sigmoid
+Gompertz
+Disturbance
+Runoff simulation essentially unaffected
+CBOD simulation substantially improved

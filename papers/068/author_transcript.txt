@@ -1,0 +1,31 @@
+Threat Model
+Quantum adversary (QPT model)
+Eavesdropping, replay, MITM
+Impersonation & session tracking
+Provide Security Assumptions
+UPQ-PAKE PROTOCOL
+Pseudonymous Registration
+Dynamic Pseudonym (PID)
+PID = H(FID || r_i || n)
+Generates session-specific pseudonym
+Ensure Unlinkability and identity privacy
+Mutual Authentication & Key Establishment
+ML-KEM (Key Encapsulation)
+ML-DSA (Digital Signature)
+Post Quantum secure primitives
+Mutual authentication & key establishment
+Secure Session Key
+SK = KDF (Shared secrets || Transcript)
+Provides forward secrecy and quantum-resistant security
+Achieved Security Properties
+Mutual authentication
+Replay & MITM resistance
+Forward secrecy
+Pseudonym unlinkability
+Session key indistinguishability
+Validated Through Security Analysis
+Cryptographic Primitives
+ML-KEM (Key Encapsulation)
+ML-DSA (Digital Signature)
+Hash Function (e.g., SHA-3)
+KDF (Key Derivation Function)

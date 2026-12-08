@@ -1,0 +1,50 @@
+STUDY DESIGN
+Multicentre, cross-sectional study
+Patients with allergic rhinitis
+and/or asthma and $\ge$1 positive
+skin prick test
+Rosario–Santa Fe
+n = 110
+Buenos Aires
+n = 100
+San Rafael–Mendoza
+n = 105
+Santa Rosa–La Pampa
+n = 62
+Total N = 377
+Rhinitis: 374 (99.2%)
+Asthma: 186 (49.3%)
+Serum specific IgE measured
+with ALEX multiplex macroarray
+Analysis at the molecular component level
+SERUM IG E $\rightarrow$ ALEX macroarray $\rightarrow$ Component-resolved
+sensitization
+REGIONAL MOLECULAR SENITIZATION PROFILES
+San Rafael–Mendoza
+Ole e 1
+Lol p 1
+Phl p 1
+Ska L 1
+Highest Alt a 1 recognition (32.4%)
+Buenos Aires
+Der p 1
+Der p 2
+Der p 23
+Predominant mite sensitization
+Santa Rosa–La Pampa
+Intermediate profile: mites + pollens
+Rosario–Santa Fe
+Intermediate mite sensitization
+KEY FINDINGS
+Molecular sensitization burden differs by asthma phenotype
+p = 0.0127
+Intermittent Mild Moderate Severe
+Positive association between molecular sensitization burden and asthma severity
+Spearman $\rho$ = 0.184
+p = 0.0117
+Molecular sensitization burden (IgE reactivity) vs Asthma severity (step)
+No association in rhinitis
+Spearman $\rho$ = -0.067; p = 0.1949
+Fel d 1 Leading epithelial component in all centres
+Can f 5 Key epithelial (dog) allergen in all centres
+Cockroach sensitization infrequent and mainly represented by Bla g 9

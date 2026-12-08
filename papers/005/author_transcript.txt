@@ -1,0 +1,44 @@
+Development and Validation of an Integrated Quality Index
+for Organic Waste-Derived Compost
+Using Fertility, Physicochemical, and Potentially Toxic Elements Parameters
+Compost Samples
+Quality Criteria Index (QCI)
+Model Validation
+International Applicability
+20 Sri Lankan producers
+(commercial scale)
+Fertility Criteria Index
+(plant nutrients)
+General Criteria Index
+(physicochemical properties & contaminants)
+QCI
+Toxic Criteria Index
+(potentially toxic elements)
+Residuals normality
+Shapiro-Wilk test
+(p > 0.05)
+Model fit (Multiple linear regression)
+R² = 0.939 (Fertility)
+R² = 0.875 (General)
+R² = 0.919 (Toxic)
+Low multicollinearity
+VIF $\checkmark$ (most predictors)
+Good correlation
+(actual vs. predicted)
+Wilcoxon rank-sum test
+No significant differences
+(p > 0.05)
+20 countries
+(from 20 peer-reviewed studies)
+Three-Tier Classification
+First Class (High quality)
+Second Class (Moderate quality)
+Rejected Compost (Low quality)
+A single, interpretable quality metric
+Producers
+Improve quality & market value
+Regulators
+Support policy & standard revision
+End-users
+Safe & reliable compost
+Toward globally harmonized compost standards

@@ -1,0 +1,21 @@
+Temporal Heterogeneity of ICU Mortality Factors: A 10-Year Multi-Centre Analysis
+Silesian ICU Registry, 2010-2020
+Is the association between a baseline characteristic and death stable over time?
+48 candidate characteristics tested
+Characteristic-by-time interaction, likelihood-ratio test
+Quintiles Calendar periods Linear time Spline time
+FDR-corrected independently (Benjamini-Hochberg)
+25,344 admissions across 34 intensive care units
+22 of 48 significant temporal heterogeneity (crude)
+12 survive adjustment for centre
+6
+Population changed move alongside the associations
+Predicted 44.4% Observed 40.5%
+In-ICU mortality: 43.4%
+11 of 48 characteristics were significant under all four time implementations
+Arterial hypertension: 37.5% $\rightarrow$ 61.1% of admissions
+Malignancy: 4.7% $\rightarrow$ 13.5% of admissions
+Contributing centres: 29 $\rightarrow$ 15 per quintile
+robust core: survive adjustment for centre centre AND case-mix
+Circulatory failure - Cardiac arrest - Disturbance of consciousness - Arterial hypertension - Infection - Severe sepsis
+Crude associations with mortality are not stable over a decade. Test temporal homogeneity - do not assume it.

@@ -1,0 +1,21 @@
+TOURNI-ED Randomized Trial
+792 adults | Emergency department | 60 mm Hg cuff
+EARLY RELEASE
+Deflation initiated when blood entered
+tube 1; completed as tube 1 filled
+n = 396
+60 mm Hg
+LATE RELEASE
+Release after the final tube filled
+n = 396
+Hemolysis
+Evaluable n = 395 per arm
+EARLY RELEASE
+17.2%
+LATE RELEASE
+26.1%
+Absolute risk reduction:
+8.9 percentage points
+NNT: 11.3
+Cuff-based result; transfer to elastic
+tourniquets remains uncertain.

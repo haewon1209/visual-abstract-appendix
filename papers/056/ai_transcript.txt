@@ -1,0 +1,34 @@
+IL-12 Family Cytokines
+IL-12p70
+IL-23
+IL-27
+IL-12p40
+IL-35
+IL-39
+TNF-$\alpha$
+IL-6
+TGF-$\beta$1 (latent)
+Compared with healthy controls in SSc patients
+$\uparrow$ IL-12p40
+$\uparrow$ IL-23
+$\uparrow$ IL-35
+$\downarrow$ IL-27
+$\downarrow$ TNF-$\alpha$
+$\downarrow$ TGF-$\beta$
+IL-35
+Modified Rodnan Skin Score (mRSS)
+Disease duration
+No association with
+Medsger severity score
+Patient age
+ACA status
+Scl-70 status
+Pulmonary fibrosis
+DLCO
+Systemic Sclerosis (SSc)
+Autoimmune dysregulation
+Vasculopathy
+Skin fibrosis
+Positive correlation
+Negative correlation
+A complex network of associations among IL-12 family cytokines in systemic sclerosis

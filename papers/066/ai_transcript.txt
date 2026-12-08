@@ -1,0 +1,30 @@
+ATTRv (hereditary)
+Pathogenic variants
+ATTRwt (wild-type)
+Aging
+Tetramer (stable)
+Dissociation & misfolding
+Misfolded monomer
+Aggregation
+Amyloid fibrils (deposition)
+Myocardium
+Cardiomyopathy
+Peripheral nerves
+Polyneuropathy
+Noninvasive diagnostics
+Precision medicine
+TTR synthesis
+(liver, choroid plexus, retinal epithelium)
+TTR (prealbumin)
+Tetrameric carrier of thyroxine and retinol-binding protein (RBP)
+Treatment strategies
+TTR stabilizers
+(kinetic stabilization)
+RNA interference (RNAi)
+(gene silencing)
+Antisense oligonucleotides (ASOs)
+(gene silencing)
+CRISPR-Cas9 genome editing
+(durable TTR suppression)
+Anti-fibril therapies
+(amyloid-depleting monoclonal antibodies)

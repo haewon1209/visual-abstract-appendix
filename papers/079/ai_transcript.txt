@@ -1,0 +1,15 @@
+MART-1-Targeted Immunotherapeutic Strategies
+Adoptive Cell Therapy (Autologous Cell Transfer)
+TCR-T Therapy
+Peptide Vaccines
+DNA Vaccines
+Dendritic Cell Vaccines
+Systematic Review of Clinical Trials
+Clinical Trials (Included)
+Efficacy and Safety Data (Extracted)
+Adoptive Cell Therapy and TCR-T
+Higher objective response rates (uncontrolled cross-trial observations)
+Higher frequency of immune-related adverse events
+Peptide- and DNA-Based Vaccine Trials
+Fewer immune-related adverse events
+May warrant further evaluation as components of combined regimens

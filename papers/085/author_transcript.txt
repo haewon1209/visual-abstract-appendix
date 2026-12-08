@@ -1,0 +1,41 @@
+Clinical Reality
+AI Approaches for Volumetric Imaging
+Multimodal VLM Capabilities
+Evaluation
+Medical imaging contains rich spatial and temporal context
+2D (Slice-based)
+Radiologists integrate information across the entire imaging study
+2D encoder + LLM
+Process individual slices
+Goal
+Sequential / Video-like
+Temporal encoder + LLM
+Model ordered slice stacks or video streams
+3D Medical Imaging
+(volume / multi-sequence)
+Hybrid 2D + 3D
+Feature fusion + LLM
+Combine 2D and 3D representations
+Native 3D
+3D encoder (native) + LLM
+Process full volumes
+Report Generation
+Structured, clinically relevant reports
+Multimodal Vision-Language Model (VLM)
+Visual Question Answering (VQA)
+Answers based on the imaging study
+Image-Text Retrieval
+Find relevant images given text or vice versa
+Build accurate, reliable, and clinically useful AI systems that understand the full 3D context of medical scans and communicate with clinicians in natural language.
+Lower 3D awareness
+Higher 3D fidelity
+Task Performance
+Classification and generative outputs (e.g., accuracy, AUC, F1)
+Generalization
+Unseen datasets and external cohorts
+Clinical Validity & Reasoning
+Diagnostic correctness and appropriate clinical reasoning
+Safety & Reliability
+Hallucinations, uncertainty, and robustness
+3D Understanding
+Spatial grounding and volumetric consistency (across slices and sequences)

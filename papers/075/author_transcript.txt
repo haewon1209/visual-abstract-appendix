@@ -1,0 +1,24 @@
+Conventional Cardiorespiratory Monitoring
+Veterinary Anesthesia Monitoring Paradox
+Frontal EEG and PTA Monitoring
+CARDIORESPIRATORY STABLE
+80
+120/80
+DP mmHg
+ACTIVE BRAINSTEM AND PROFOUNDLY DEPRESSED CORTEX
+Frontal EEG
+Cortical suppression $\rightarrow$ unconsciousness (hypnosis)
+Cortex
+EEG monitoring indicates cortical depression through low PSI values and elevated burst-suppression ratios
+PTA decreases with nociceptive input due to high sympathetic tone
+Brainstem responses reflect effectiveness of antinociception.
+PTA monitors autonomic tone balance
+SENSORY BLOCKADE
+Frontal EEG
+Nociception Index (PTA)
+Morphine Epidural segmental antinociception / sensory blockade
+Fentanyl Infusion systemic antinociception
+Regional Nerve Block local sensory blockade (afferent blockade)
+Anesthetic modulation of brainstem-cortical interactions
+NOCICEPTIVE STIMULUS
+Reduced autonomic reactivity indicates effective antinociception and blunting of brainstem responses.

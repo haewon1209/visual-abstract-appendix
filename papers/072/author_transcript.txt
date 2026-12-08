@@ -1,0 +1,36 @@
+Personalized Digital Spine-Outcomes Framework
+Patient & Diagnosis
+• Lumbar disc herniation
+• Cervical disc herniation
+• Cervical myelopathy
+• Lumbar spinal stenosis
+Online CVAT
+• Tokenized secure link
+• 90-second Go/No-Go task
+• Remote completion
+• VRT and VRT/RT
+PROMs & Clinical Data
+• Pain scores
+• ODI / NDI / mJOA
+• Imaging and exam
+• Rehabilitation progress
+Personalized Follow-up
+• Recovery trajectory
+• Delayed recovery
+• Non-responder signal
+• Targeted rehabilitation
+Integrated longitudinal interpretation
+PROMs + clinical findings + online CVAT performance interpreted together
+Goal: identify recovery, delayed recovery, and non-responder patterns for precision rehabilitation.
+Recovery
+• Pain and disability improve
+• Attentional stability normalizes
+• Routine follow-up
+Delayed Recovery
+• Persistent symptoms or plateau
+• VRT remains elevated
+• Earlier reassessment and targeted care
+Non-Responder
+• Persistent symptoms or plateau
+• VRT remains elevated
+• Earlier reassessment and targeted care

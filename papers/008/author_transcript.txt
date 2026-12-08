@@ -1,0 +1,34 @@
+Conformational states
+of bovine chymosin
+Substrate recognition
+Pre-reaction
+enzyme–substrate complex
+QM/MM refinement
+Key outcome
+Chn-SI (closed)
+His98–Pro99–His100–Pro101–His102
+$\kappa$-casein fragment
+Phe105–Met106 (scissile bond)
+Exploratory water approach
+toward the scissile carbonyl
+Chn-Act (open)
+His98 Pro99 His100 Pro101 His102
+Phe105 Met106
+Atomistic model
+of the Chn/$\kappa$-CN
+pre-reactive complex
+Tyr77
+k-casein peptide
+Asp34 Asp216
+Relative energy
+Scissile bond positioned with
+H$_2$O bridging Asp34 and Asp216
+Energetic increase
+along the water approach
+Q(water) $\cdots$ C(carbonyl) distance
+Multipoint substrate anchoring
+by the His–Pro cluster
+Framework for understanding
+substrate recognition
+and water-assisted catalysis by bovine
+chymosin

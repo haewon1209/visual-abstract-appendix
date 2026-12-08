@@ -1,0 +1,35 @@
+PANDORAS
+Empirical assessment of city freight operations using real delivery and product data
+1 Delivery records
+2 Product dataset
+3 Route-day reconstruction
+4 Deterministic reordering
+5 Load proxy assignment
+6 Comparative indicators
+7 Main result
+126,073 operations,
+855 route IDs,
+1,331 municipalities
+4,439 SKU records
+historical delivery
+sequence + coordinates
+within-route spatial
+reordering
+product-weight-based
+delivery load proxies
+distance proxy
+load-sensitive
+transport-intensity proxy
+structural
+characteristics
+18,420 km $\rightarrow$ 15,870 km
+13.84%
+reduction in inter-stop
+geodesic distance proxy
+Source: Authors. | PANDORAS framework
+Future AI / digital twin
+extensions
+Real industrial data can operationalise
+selected PANDORAS functions
+No full-framework validation; supports future
+road-network, telemetry and AI extensions

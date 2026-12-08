@@ -1,0 +1,57 @@
+WEARABLE SENSORS
+Activity, rumination, physiological data
+CAMERAS & IMAGING
+Behaviour, body condition, thermal imaging
+ENVIRONMENTAL SENSORS
+Temperature, humidity, gas, air quality
+IoT CONNECTIVITY
+Real-time data transfer from farm to cloud
+AI • MACHINE LEARNING
+• ANALYTICS
+Actionable Insights
+Mitigation: Reducing Environmental Impact
+Enteric methane reduction
+Precision feeding and additive strategies help lower enteric CH4 emissions
+Resource & feed efficiency
+Optimised rations and reduced waste improve feed, water and energy use
+Manure & nutrient management
+Real-time monitoring supports better storage, treatment and nutrient use
+Genetic & management strategies
+Selection for low-emission, productive and climate-resilient animals
+ENVIRONMENTAL TWIN
+Climate & microclimate monitoring
+Heat stress prediction
+Extreme event alerts
+ANIMAL TWIN
+Physiological & behavioural state
+Health & welfare monitoring
+Performance prediction
+BARN TWIN
+Ventilation & airflow simulation
+Cooling & humidity control
+Energy efficiency
+ADAPTATION: Building Climate Resilience
+Heat-stress detection
+Wearables & non-invasive sensors detect stress early, before productivity losses occur
+Behavioural monitoring
+Activity, rumination, lying time and social behaviour analysis for early warning
+Smart environmental control
+Automated ventilation, cooling and humidity management associated with lower energy use
+Improved welfare & productivity
+Better health, reproduction and performance under climatic stress
+DIGITAL TWIN FRAMEWORK
+Lower GHG emissions (CH4, CO2)
+Higher resource use efficiency (feed, water, energy)
+Better animal welfare & health (well-being)
+Stronger resilience to climate change (adapt & withstand)
+Economic sustainability (profitability)
+OUTCOMES FOR A SUSTAINABLE LIVESTOCK SECTOR
+CH4
+$\text{CO}_2$
+CH4
+Challenges & Barriers to Adoption
+High initial investment
+Limited interoperability
+Insufficient technical support & training
+Uneven applicability to extensive & smallholder systems
+Precision livestock farming, when combined with genetic, nutritional and management strategies, enhances animal welfare, reduces environmental impact and strengthens the resilience and sustainability of livestock systems under climate change.

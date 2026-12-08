@@ -1,0 +1,30 @@
+Spatio-temporal
+Agroclimatic Data
+Temperature
+Humidity
+Rainfall
+Soil moisture
+Land cover
+Geographic location
+Central Karnataka
+Data Preprocessing
+Missing-value
+estimation
+Outlier treatment
+Scale normalization
+Data stratification
+SMOTE-ENN
+resampling
+Hybrid Spatiotemporal
+Learning Model
+RF attention
++
+BiLSTM
+Regional agroclimatic
+mapping
+Areca nut yield
+prediction
+Genotype analysis
+(resilience
+and stability)
+Precision agriculture decisions

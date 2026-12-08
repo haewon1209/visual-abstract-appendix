@@ -1,0 +1,17 @@
+Quantum Attacks
+ECC RSA
+Dynamic Pseudonymous Identity
+ML-DSA (Mutual Authentication)
+ML-KEM (Session Key Establishment)
+Identity Privacy & Unlinkability
+Nonce Freshness Verification
+Transcript Binding
+Contributory Dual-Ephemeral Session Entropy
+Forward Secrecy
+Cyber Threats in IoV
+Replay Attacks
+Impersonation
+Man-in-the-Middle
+Message Tampering
+Session Hijacking
+Post-Quantum Secure Vehicular Network

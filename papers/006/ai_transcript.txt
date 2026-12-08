@@ -1,0 +1,42 @@
+1 Input Data / Challenge
+Herbal materials
+Multi-herb formulations
+Analytical interpretation of multi-herb formulations is difficult because constituent measurements, composition ratios, and extraction conditions are rarely integrated quantitatively.
+EF-indexed resource
+271 herbal materials
+22 multi-herb formulations
+Paired solvents:
+Water 30% Ethanol
+Endpoints (formulation EF)
+ABTS DPPH TPC TFC
+Potency-type responses (ABTS, DPPH)
+Content-type responses (TPC, TFC)
+2 Construction of Theoretical Formulation Descriptor
+Constituent EF values
+Composition ratios
+Solvent-matched extraction yields
+Weighted averaging (across formulation constituents)
+EF_theo = $\frac{\sum w_i \cdot EF_i}{\sum w_i \cdot Y_i}$
+Additive theoretical formulation EF
+Constituent-based additive reference descriptor
+Endpoint-specific, solvent-matched
+3 QHMCAR Modeling and Evaluation
+Theoretical EF $\rightarrow$ Calibration $\rightarrow$ Observed EF
+QHMCAR regression
+Predictor screening
+Least-squares calibration
+Additive-deviation analysis
+Diagnostics
+Fixed-form refitting
+Nested grouped LOPO
+Solvent sensitivity
+Calibration (fit)
+Internal validation (LOPO)
+4 Key Outcomes / Interpretation
+Retained full-data models: apparent $R^2 = 0.748-0.830$
+Fully nested grouped LOPO: $Q^2 = 0.543-0.809$
+Transformation screening: modest improvement for DPPH; matched ABTS; lower $Q^2$ for TPC and TFC vs untransformed linear baseline
+Positive additive deviations were endpoint-dependent, strongest for ABTS
+Solvent sensitivity: limited additional variation, except an ABTS-specific intercept shift
+QHMCAR enables transparent formulation-level expectation, calibration, and internal validation.
+Does not imply pharmacological synergy, therapeutic efficacy, or external predictive validity.

@@ -1,0 +1,53 @@
+Primary Cells
+Closest to native state
+Immortalized Cell Lines
+Stable and scalable
+Induced Pluripotent Stem Cells (iPSCs)
+Unlimited potential
+Organoids and Advanced In Vitro Models
+Recapitulate tissue organization
+In Vivo Models (Reference Context)
+Whole-organism complexity
+Strengths
+• Can retain tissue- and donor-specific features
+• Relevant for early mechanistic studies
+Limitations
+• Finite lifespan
+• Donor-to-donor variability
+Strengths
+• Extended proliferation and scalability
+• Amenable to standardized experiments
+Limitations
+• Immortalization-associated genetic/phenotypic alterations
+• May not fully recapitulate native physiology
+Strengths
+• Patient-specific and genetically tractable
+• Can generate diverse cell types
+Limitations
+• Donor-, clone-, and differentiation-associated variability
+• Time-consuming and require rigorous quality control
+Strengths
+• Capture selected aspects of tissue architecture and function
+• Enable multicellular interactions and disease modeling
+Limitations
+• Batch-to-batch and matrix variability
+• Incomplete maturation and lack of systemic context
+Strengths
+• Complete physiological context
+• Essential for validation of complex biology and therapeutics
+Limitations
+• Species differences
+• High cost, time, and ethical considerations
+Key Considerations for Model Selection
+Research question
+Cell type and species
+Physiological fidelity
+Variability and reproducibility
+Maturity and functionality
+Scalability and throughput
+Genetic tractability
+Cost and resources
+Validation requirements
+Fit-for-purpose model selection
+No single model is universally optimal — each in vitro model has unique strengths and limitations.
+Integrating complementary models and selecting the most appropriate system for the specific scientific question will enable more robust and translatable discoveries.

@@ -1,0 +1,41 @@
+Application Areas
+in IWW Treatment
+Prediction and Soft Sensing
+Process Optimization
+and Control
+Monitoring and Digitalization
+Adsorption and Material-Based
+Treatment
+Membrane Processes
+Advanced Oxidation and Degradation
+Frequently Applied Techniques
+Artificial Neural Networks
+Support Vector Machines
+Random Forests
+Hybrid Models
+Major Barriers
+to Practical Deployment
+Limited transferability
+across wastewater matrices
+Insufficient field-scale validation
+Inconsistent sensor
+and data quality
+Limited interpretability
+Weak integration with
+treatment-plant control systems
+Promising Pathways
+for Near-Term Implementation
+Chemical oxygen demand
+soft sensing
+pH and chemical-dosing support
+Real-time monitoring
+and anomaly detection
+Closed-Loop Control
+Requires stronger validation of
+reliability, safety, and long-term
+performance
+From Isolated,
+Model-Centered Research >>> Toward
+System-Level Deployment
+Transferability Validation
+Interpretability Control Integration

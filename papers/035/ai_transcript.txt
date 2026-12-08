@@ -1,0 +1,16 @@
+Early Release
+Blood enters the first tube
+Cuff deflation completed as that tube fills
+VS
+Late Release
+Cuff deflation after the last tube fills
+Study Design
+Randomized trial
+1:1
+Adults in the emergency department (ESI 3–5)
+Stasis at 60 mm Hg
+Outcome: hemolysis index (1+ or greater)
+Less hemolysis
+More hemolysis
+Conclusion
+Early cuff release significantly reduced specimen hemolysis under a standardized 60 mm Hg cuff pressure in emergency department patients (ESI 3–5).

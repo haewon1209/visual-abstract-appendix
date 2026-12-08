@@ -1,0 +1,37 @@
+Carbon Nanocones (CNCs)
+Apex topology
+Geometry (cone angle)
+Edge chemistry
+Descriptor Register
+Structural identity
+Property definition
+Computational or experimental conditions
+Source location
+Evidence class
+CNC probes characterize polymers
+Cone-particle assemblies conduct within adhesives
+Hollow nanocone arrays perform capacitive deionization
+Conical carbon films emit electrons
+Evidence from Nanohorn–Polymer Composites (Indirect)
+Dispersion
+Reinforcement
+Percolation
+Responsive interfaces
+CNC–Polymer Interfaces
+Computational Predictions
+CNC–polyethylene interphases
+Chitosan-associated adsorption
+Electronic tuning
+Ion storage
+Thermal rectification
+Key Insights
+Source-resolved comparisons (avoid untraceable pooled ranges)
+Model and method compatibility (restricts comparisons)
+Finite-size and edgestate effects (prevent a universal angle-to-property ordering)
+Experimental polymer-related evidence remains sparse and processing-dependent
+Validation Roadmap
+Model convergence
+Structural characterization
+Matched controls
+Application-specific tests
+A traceable framework that separates computational promise from measured material and device performance

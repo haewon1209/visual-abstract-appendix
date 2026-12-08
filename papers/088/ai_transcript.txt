@@ -1,0 +1,22 @@
+BIM
+(Planned Information)
+AR
+(On-Site Visualization)
+Inputs for
+Progress Monitoring
+Schedule Information
+Working-Day Records
+Concrete Production Data
+Labor Payment Records
+Process Assessment
+Identify Schedule Deviations
+Schedule Recovery after Management Interventions
+Communication
+Decision Support
+Schedule Implications
+Cost Implications
+(Labor Payments)
+Sustainability Implications
+(Resource-Efficient IManagement)
+BIM-AR as a Complementary Visual Verification
+and Decision-Support Tool for Periodic Construction Progress Monitoring

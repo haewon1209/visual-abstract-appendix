@@ -1,0 +1,23 @@
+1 OPTICAL MONITORING STATION
+2 STAGED EVALUATION WORKFLOW
+3 PROTOCOL-LEVEL EVIDENCE CHAIN
+4 KEY OPERATIONAL FINDINGS
+5 TAKEAWAY
+Controlled belt-loop tests
+PLC integration
+Commissioning and protected operation
+Confirmed field event
+Optical station
+On-camera processing
+Modbus RTU
+Protocol gateway protocol conversion
+Profibus DP
+Plant PLC / supervisory system
+14 protection-output assertions grouped into 6 investigations
+Day 1 first documented protection-output event
+Day 106 confirmed edge-tear event
+Automatic conveyor stop followed by field confirmation
+Retrospective staged evaluation connects controlled evidence, industrial integration, and a confirmed field event.
+2 Face cameras (upper)
+1 Contraface camera (lower)
+Optical monitoring station

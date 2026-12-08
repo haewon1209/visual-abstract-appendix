@@ -1,0 +1,20 @@
+Ovarian cancer
+Platelet-free plasma
+Flow cytometry
+Platelet
+Platelet-derived extracellular vesicles (EVs)
+Platelet EV (CD41+)
+Plelet protein markers on EVs
+CD62P+anti-GELS
+CD62P+anti-SRC
+CD62P+anti-ACTN4
+CD62P-anti-MYCT1
+CD62P-anti-SRC
+CD62P-anti-ERP29
+CD62P-anti-MAP1A
+Benign adnexal lesion
+Ultrasound assessment
+CA125
+Platelet EV markers
+Borderline adnexal lesion
+Distinguish ovarian cancer from benign and borderline adnexal lesions

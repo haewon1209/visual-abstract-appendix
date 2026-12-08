@@ -1,0 +1,21 @@
+Nutritional preparations
+Vitamin D3
+Cinnamon
+D-chiro-inositol
+Omega-3 fatty acids
+Plant extracts
+Systematic review & exploratory meta-analysis
+MEDLINE, Embase, Cochrane Library
+Intervention-comparator pairs
+Risk of bias: RoB 2
+Certainty: GRADE
+Vitamin D3
+Increased 25-hydroxyvitamin D (25(OH)D)
+Cinnamon
+Decreased HOMA-IR (insulin resistance)
+Vitamin D3
+No clear change in fasting insulin or glucose
+D-chiro-inositol
+Highly imprecise estimates
+Conclusion
+Apart from the expected rise in 25(OH)D, nutritional preparations showed no robust short-term metabolic effect in PCOS. The evidence does not support ranking preparations or treatment recommendations.

@@ -1,0 +1,57 @@
+Sustainable Wastewater Reclamation and Industrial Reuse
+Integrated membrane filtration and hybrid hydrodynamic cavitation · full-scale process simulation, 1000 m³/h municipal wastewater
+INPUT
+Municipal
+wastewater
+1000 m³/h
+Medium-strength design
+baseline
+Activated
+sludge
+>
+Pre-denitrification and
+nitrification, SRT 12 d,
+HRT 5 h
+Microfiltration
+PVDF hollow fibre, 0.1
+µm, 80% recovery
+Reverse
+osmosis
+>
+3-stage, 80% recovery,
+>99.6% salt rejection
+UV photolysis
+Redundant barrier,
+direct photolysis of
+micropollutants
+Cavitation +
+O₃/H₂O₂
+>
+Venturi reactor, 7.5
+mg/L O₃, 0.3 mM H₂O₂
+OUTPUT
+Reusable water
+754.6 m³/h
+High-purity, demineralised
+Wastewater treatment ·
+1.03 kWh/m³
+Water reuse section · 1.55 kWh/m³
+Matrix engineering: RO upstream of the AOP
+Chosen to keep the oxidation stage free of scavengers
+Salts, organic matter and carbonate alkalinity are removed first, so •OH radicals
+attack only trace organics
+COD
+339.8 → 0.09
+mg/L, deep organic mineralisation
+TOC
+115.1 → 0.03
+mg/L
+WATER RECOVERY
+75.5%
+water plant, RO the largest share
+SPECIFIC ENERGY
+1.98 kWh/m³
+ELECTRICITY COST
+0.66 €/m³
+Reuse: Boiler feedwater make-up Cooling towers Process water
+Meets: Italian D.M. 185/2003 EU 2020/741 Class A

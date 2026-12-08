@@ -1,0 +1,23 @@
+VPA (HDAC inhibitor)
+MI192 (HDAC2/3 inhibition)
+p300 (activation or overexpression)
+HDAC2/3
+Histone acetylation
+(H3/H4, H3K27Ac)
+Open chromatin
+(increased accessibility)
+Enhancer
+Chromatin looping
+(enhancer-promoter)
+NHE3 promoter
+(p-1329 to -161)
+$\uparrow$ NHE3 mRNA and protein
+Na$^+$
+H$^+$
+NHE3
+IBD or intestinal infections
+Diarhea
+(associated with reduced NHE3 expression/function)
+HDAC2 inhibition and histone acetylation
+$\uparrow$ NHE3 expression
+Therapeutic implications for inflammation-associated diarrhea

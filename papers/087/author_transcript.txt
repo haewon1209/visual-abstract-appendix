@@ -1,0 +1,12 @@
+Valproic Acid
+Na+
+NHE3
+H+
+NHE3 mRNA
+HDAC2
+p300
+Chromatin Loop
+Distal Enhancer Region (H3K27Ac marks)
+Open Chromatin State (p-1328/-541)
+Partial Open Chromatin State (p-406/-118)
+hNHE3

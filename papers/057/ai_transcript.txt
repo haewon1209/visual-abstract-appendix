@@ -1,0 +1,20 @@
+Steppe zone
+Transition zone
+Growth chamber experiment
+Seedling
+One expanded leaf
+Two expanded leaves
+Three expanded leaves
+Early senescence
+Late senescence
+Steppe accession
+Transition accession
+Combination of acquisitive and conservative traits (in steppe accession)
+Greater fineroot length percentage
+Smaller root diameter
+Longer single roots
+Fewer roots
+Slower rhizochron
+Faster phyllochron
+Asynchronous leaf and root tissue appearance rates (partial decoupling)
+Adaptive trait variation linked to different environments (local adaptation)
